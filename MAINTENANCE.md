@@ -1,23 +1,36 @@
 # Maintaining the profile
 
 The README is the public profile. The Python validator and GitHub Actions workflows
-maintain the six SVGs served from the `output` branch. Python 3.9 or newer is
+maintain the seven SVGs served from the `output` branch. Python 3.9 or newer is
 required; the validator and tests use only the standard library.
 
 ## Theme
 
-The bunker palette uses near-black panels (`#0A0A0A`, `#111111`), ash text
-(`#9CA3AF`), warning amber (`#FFB000`), alert red (`#E11D1D`), rust orange
-(`#C2410C`), and a small radiation-green accent (`#7CFC00`).
+The Doctor Doom palette uses near-black backgrounds (`#070B09`, `#0B120E`), hood green
+(`#14532D`, `#0E3B20`), emerald glow (`#2FBF71`, `#5CFFA0`), steel (`#8FA39A`, `#C5D1CB`,
+`#4A5A53`), bronze trim (`#B08D57`), and pale text (`#D7E3DC`). `#8B1A1A` is reserved
+for danger accents.
 
-- `README.md` sets the typing, badge, and LeetCode colors and selects dark skill
-  icons. The header, footer, and illustrative clock have their own backgrounds
-  and palette in `assets/doomsday-*.svg`.
-- `.github/workflows/snake.yml` sets the stats, languages, streak, and snake
-  colors. Platane only supports a background parameter for GIFs, so
-  `scripts/set_snake_background.py` adds a dark panel to both snake SVGs.
-- `scripts/generate_activity_graph.py` sets the contribution graph palette for
-  both publishing workflows.
+- `assets/header.svg`, `assets/footer.svg`, and `assets/divider.svg` contain the original
+  vector artwork. `assets/typing.svg` keeps the typing lines local and transparent.
+  The rain and typing respect reduced-motion preferences.
+- `README.md` sets the badge and LeetCode palettes and selects dark skill icons.
+- `.github/workflows/snake.yml` sets the stats, languages, streak, and snake colors.
+  `scripts/set_snake_background.py` adds the dark panel to both snake SVGs.
+- `scripts/generate_activity_graph.py` sets the activity graph palette.
+- `scripts/generate_doomsday_countdown.py` owns the `RELEASE_DATE` constant for the
+  [U.S. theatrical release](https://movies.disney.com/avengers-doomsday). The
+  generator counts down by UTC calendar day and switches to “NOW IN THEATERS”
+  on release day. `assets/doomsday-countdown.svg` is the committed preview.
+  Update Doomsday Countdown publishes `doomsday-countdown.svg` to `output` daily
+  at 00:11 UTC. The full card workflow also generates the countdown so it stays
+  in the output bundle during a full publish.
+
+To regenerate the committed preview:
+
+```sh
+python scripts/generate_doomsday_countdown.py --output assets/doomsday-countdown.svg
+```
 
 ## Content refresh checklist
 
@@ -35,9 +48,10 @@ From the repository root, run:
 ```sh
 python -m unittest discover -s tests -v
 python scripts/validate_profile_assets.py dist
+python scripts/validate_profile_assets.py dist --asset doomsday-countdown.svg
 ```
 
-The second command requires generated SVGs in `dist/`; it exits with status 1 if
+Both validation commands require generated SVGs in `dist/`. Validation exits with status 1 if
 an expected asset is missing, empty, malformed, an error card, or lacks basic
 renderable content. The tests create their own temporary assets.
 
@@ -52,7 +66,7 @@ selected pushes to `main`, or manually from the repository's Actions tab.
 Scheduled execution times may be delayed by GitHub.
 
 The generation job has read-only repository access. It runs tests, generates all
-six cards, validates them, and uploads a short-lived artifact. A separate job
+seven cards, validates them, and uploads a short-lived artifact. A separate job
 downloads that artifact and publishes it to `output` with write permission.
 Only runs from `main` can publish; manual runs from other branches generate an
 artifact for inspection. A failure before publication leaves existing cards intact.
@@ -87,7 +101,7 @@ This lightweight workflow generates and validates only `github-activity-graph.sv
 Publication preserves the other files in `output`, and both publishing workflows
 share a concurrency group to prevent concurrent writes. Read-only generation and
 write access restricted to publication also apply to these refreshes. API failures
-leave the previous graph intact. The full six-card workflow continues its existing
+leave the previous graph intact. The full card workflow continues its existing
 twice-daily schedule.
 
 Manual runs are available in the Actions tab. An optional `repository_dispatch`
@@ -109,7 +123,7 @@ or ruleset settings.
 
 ### Header view counter
 
-The header uses [Hits](https://github.com/silentsoft/hits) for its live view counter.
+The profile header uses [Hits](https://github.com/silentsoft/hits) for its live view counter.
 The former Komarev badge failed through GitHub's image proxy even when some direct
 requests succeeded. On 2026-10-14, its last readable total was 200; `extraCount=200`
 carries that total into the replacement counter. Keep this offset fixed, and keep

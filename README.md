@@ -1,32 +1,32 @@
 <div align="center">
 
-<img alt="Meet Kapadia, last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering." src="assets/doomsday-header.svg" width="800"/>
+<img alt="Meet Kapadia, last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering." src="assets/header.svg" width="820"/>
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FFB000&background=0A0A0A&center=true&vCenter=true&width=630&height=50&lines=Production-grade+AI+%2B+full-stack+builds;Distributed+systems+%C2%B7+concurrency+%C2%B7+performance;Shipping+ambitious+ideas+from+the+bunker" alt="Bunker terminal. Production-grade AI and full-stack builds. Distributed systems, concurrency, and performance. Shipping ambitious ideas from the bunker." />
+  <img src="assets/typing.svg" alt="Production-grade AI and full stack. Distributed systems and concurrency. Performance first. Ship the product." width="620"/>
 </a>
 
 <br/>
 
-<img alt="Doomsday Clock near midnight. T-minus: ship it." src="assets/doomsday-clock.svg" width="310"/>
+<img alt="Avengers: Doomsday theatrical release countdown" src="assets/doomsday-countdown.svg" width="380"/>
 
 <br/>
 
-<img alt="IIIT Vadodara — B.Tech CSE, 2024–2028" src="https://img.shields.io/badge/IIIT%20Vadodara-B.Tech%20CSE%20%2724--%2728-FFB000?style=flat-square&labelColor=0A0A0A"/>
-<img alt="📍 — Gujarat, India" src="https://img.shields.io/badge/📍-Gujarat%2C%20India-E11D1D?style=flat-square&labelColor=0A0A0A"/>
+<img alt="IIIT Vadodara — B.Tech CSE, 2024–2028" src="https://img.shields.io/badge/IIIT%20Vadodara-B.Tech%20CSE%20%2724--%2728-2FBF71?style=flat-square&labelColor=0B120E"/>
+<img alt="📍 — Gujarat, India" src="https://img.shields.io/badge/📍-Gujarat%2C%20India-14532D?style=flat-square&labelColor=0B120E"/>
 
 <p>
-<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="mailto:meetkapadia1710@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-14532D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B120E"/></a>
+<a href="mailto:meetkapadia1710@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-14532D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-2FBF71?style=for-the-badge&logo=github&logoColor=white&labelColor=0B120E"/></a>
 </p>
 
 <p>
-<a href="https://hits.sh/github.com/meetkapadia1710-tech/"><img alt="Profile view counter" src="https://hits.sh/github.com/meetkapadia1710-tech.svg?style=flat-square&amp;label=Profile%20Views&amp;color=FFB000&amp;labelColor=0A0A0A&amp;extraCount=200"/></a>
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/meetkapadia1710-tech?style=flat-square&color=FFB000&labelColor=0A0A0A&label=Followers"/>
-<img alt="GitHub stars" src="https://img.shields.io/github/stars/meetkapadia1710-tech?style=flat-square&color=FFB000&labelColor=0A0A0A&label=Stars"/>
+<a href="https://hits.sh/github.com/meetkapadia1710-tech/"><img alt="Profile view counter" src="https://hits.sh/github.com/meetkapadia1710-tech.svg?style=flat-square&amp;label=Profile%20Views&amp;color=2FBF71&amp;labelColor=0B120E&amp;extraCount=200"/></a>
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/meetkapadia1710-tech?style=flat-square&color=2FBF71&labelColor=0B120E&label=Followers"/>
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/meetkapadia1710-tech?style=flat-square&color=2FBF71&labelColor=0B120E&label=Stars"/>
 </p>
 
 <picture>
@@ -39,9 +39,11 @@
 
 <br/>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## ☢️ SURVIVOR PROFILE
+<a name="about-me"></a><a name="-survivor-profile"></a>
+
+## 🛡️ BEHIND THE MASK · About
 
 ```yaml
 name: "Meet Kapadia"
@@ -56,16 +58,20 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 <div align="center">
 
-### 🚨 OPEN FOR DEPLOYMENT
+<a name="open-to"></a><a name="-open-for-deployment"></a>
+
+### ⚔️ OPEN TO COMMAND · Open To
 **Software Engineer Internships (SDE)** • **Full-Stack Engineering Roles**<br/>
 **AI/ML & Applied LLM Engineering** • **Systems & Backend Engineering**<br/>
 **Open Source Collaboration**
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 🧰 SURVIVAL KIT
+<a name="tech-stack"></a><a name="-survival-kit"></a>
+
+## 🔩 THE ARSENAL · Tech Stack
 
 <div align="center">
 
@@ -87,9 +93,11 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 🧠 THE MACHINE CORE
+<a name="ai--ml-engineering"></a><a name="-the-machine-core"></a>
+
+## 🧪 LATVERIAN SORCERY × SCIENCE · AI / ML
 
 | Domain | What I work on |
 |---|---|
@@ -103,9 +111,11 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 **Learning:** Generative AI with LangGraph and LangChain.
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 🏚️ FORTIFIED BUILDS
+<a name="featured-projects"></a><a name="-fortified-builds"></a>
+
+## 🏰 CONQUESTS · Featured Projects
 
 <details>
 <summary><b>▸ RepoGrade — AI-Powered GitHub Repository Intelligence Platform</b></summary>
@@ -217,9 +227,11 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 
 </details>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## More Builds
+<a name="more-builds"></a>
+
+## 🗡️ SIDE CAMPAIGNS · More Builds
 
 | Project | One-line description | Stack | Links |
 |---|---|---|---|
@@ -228,9 +240,11 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 | **API Traffic Optimizer** | Intelligent API Traffic Optimizer, a team project at IIIT Vadodara. | Python · FastAPI · Redis | [Source](https://github.com/DISHANT4714Y/API_TRAFFIC_OPTIMIZER) |
 | **LearnFlex** | Team DBMS project for online exam prep. My contribution was Practice Mode. | PostgreSQL on Neon · 3NF/BCNF schema | [Source](https://github.com/DhirGoplani/Learn_Flex) |
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 📡 FIELD OPERATIONS
+<a name="experience"></a><a name="-field-operations"></a>
+
+## 👑 THE DOMAIN · Experience
 
 ### Freelance Full-Stack Engineer — Independent Client Engagements
 `Ongoing`
@@ -247,9 +261,11 @@ Design and delivery of production web platforms for real clients across industri
 
 **Skills:** `Next.js` `React Three Fiber` `TypeScript` `Firebase` `Tailwind CSS` `Client Communication` `Production Deployment`
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 🎖️ SURVIVAL RECORD
+<a name="achievements"></a><a name="-survival-record"></a>
+
+## 🎖️ SPOILS OF WAR · Achievements
 
 | Recognition | Details |
 |---|---|
@@ -259,46 +275,52 @@ Design and delivery of production web platforms for real clients across industri
 | 📈 **Competitive Programming** | Active on [CodeChef](https://www.codechef.com/users/neat_otters_97) (rating: 1462) and LeetCode |
 | ⚙️ **Solo-Built Production Systems** | Architected and shipped multi-module systems (J.A.R.V.I.S, RepoGrade) independently, end to end |
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 📜 CLEARANCE LEVELS
+<a name="certifications"></a><a name="-clearance-levels"></a>
+
+## 📜 DECREES · Certifications
 
 <div align="center">
 
 **Cloud & AI**
 
-<img alt="Oracle — OCI 2025 Generative AI Professional" src="https://img.shields.io/badge/Oracle-OCI%202025%20Generative%20AI%20Professional-E11D1D?style=flat-square&logo=oracle&logoColor=white&labelColor=0A0A0A"/>
+<img alt="Oracle — OCI 2025 Generative AI Professional" src="https://img.shields.io/badge/Oracle-OCI%202025%20Generative%20AI%20Professional-14532D?style=flat-square&logo=oracle&logoColor=white&labelColor=0B120E"/>
 
 **Full-Stack Web Development**
 
-<img alt="Apna College — Delta Full Stack (MERN)" src="https://img.shields.io/badge/Apna%20College-Delta%20Full%20Stack%20(MERN)-FFB000?style=flat-square&logoColor=white&labelColor=0A0A0A"/>
+<img alt="Apna College — Delta Full Stack (MERN)" src="https://img.shields.io/badge/Apna%20College-Delta%20Full%20Stack%20(MERN)-2FBF71?style=flat-square&logoColor=white&labelColor=0B120E"/>
 
 **AI Workshops**
 
-<img alt="IIT Bombay — AI Workshop" src="https://img.shields.io/badge/IIT%20Bombay-AI%20Workshop-FFB000?style=flat-square&logoColor=white&labelColor=0A0A0A"/>
+<img alt="IIT Bombay — AI Workshop" src="https://img.shields.io/badge/IIT%20Bombay-AI%20Workshop-2FBF71?style=flat-square&logoColor=white&labelColor=0B120E"/>
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## ⚔️ COMBAT LOGS
+<a name="coding-profiles"></a><a name="-combat-logs"></a>
+
+## ⚙️ COMBAT LOGS · Coding Profiles
 
 <div align="center">
 
 <p>
-<a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 784 Solved" src="https://img.shields.io/badge/LeetCode-784%20Solved-FFB000?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><img alt="GeeksforGeeks — Profile" src="https://img.shields.io/badge/GeeksforGeeks-Profile-7CFC00?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://www.codechef.com/users/neat_otters_97"><img alt="CodeChef — Competitive Programming" src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-E11D1D?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-FFB000?style=for-the-badge&labelColor=0A0A0A"/></a>
+<a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 784 Solved" src="https://img.shields.io/badge/LeetCode-784%20Solved-2FBF71?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><img alt="GeeksforGeeks — Profile" src="https://img.shields.io/badge/GeeksforGeeks-Profile-8FA39A?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://www.codechef.com/users/neat_otters_97"><img alt="CodeChef — Competitive Programming" src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-14532D?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-2FBF71?style=for-the-badge&labelColor=0B120E"/></a>
 </p>
 
-<img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&font=Fira%20Code&colors=0A0A0A,111111,9CA3AF,F3F4F6,FFB000,9CA3AF,C2410C,E11D1D" width="460"/>
+<img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&font=Fira%20Code&colors=070B09,0B120E,D7E3DC,8FA39A,2FBF71,5CFFA0,B08D57,14532D" width="460"/>
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 📊 TELEMETRY
+<a name="github-analytics"></a><a name="-telemetry"></a>
+
+## 📡 SURVEILLANCE · GitHub Analytics
 
 <div align="center">
 
@@ -309,9 +331,11 @@ Design and delivery of production web platforms for real clients across industri
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 📈 SIGNAL TRACE
+<a name="contribution-activity"></a><a name="-signal-trace"></a>
+
+## 🌧️ SIGNAL IN THE RAIN · Contribution Activity
 
 <div align="center">
 
@@ -319,10 +343,12 @@ Design and delivery of production web platforms for real clients across industri
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
 
-## 🎯 CURRENT MISSION
+<a name="current-focus"></a><a name="-current-mission"></a>
+
+## 🔥 CURRENT CAMPAIGN · Current Focus
 
 ```yaml
 Current_Status:
@@ -348,29 +374,31 @@ Current_Status:
     - "Systems & Backend Engineering"
 ```
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
-## 📻 OPEN CHANNEL
+<a name="connect"></a><a name="-open-channel"></a>
+
+## ✉️ REQUEST AN AUDIENCE · Connect
 
 <div align="center">
 
 <p>
-<a href="mailto:meetkapadia1710@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="mailto:meetkapadia1710@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-14532D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-14532D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-2FBF71?style=for-the-badge&logo=github&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
+<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
 </p>
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="820" alt="Bronze and emerald section divider"/></div>
 
 <div align="center">
 
-*"Even in the fallout, engineering turns ambition into systems that compile, scale, and ship."*
+*"The stack is mine to command. The product still has to ship."*
 
-<img alt="End of transmission" src="assets/doomsday-footer.svg" width="800"/>
+<img alt="Rain over an emerald wave edged with bronze" src="assets/footer.svg" width="820"/>
 
 </div>
 
@@ -383,3 +411,5 @@ dependency updates, and troubleshooting.
 </details>
 
 _Last reviewed: 2026-12-10_
+
+<sub>Fan-made theme inspired by Marvel's Avengers: Doomsday. Doctor Doom and Avengers: Doomsday are trademarks of Marvel/Disney. Not affiliated or endorsed. All artwork here is original.</sub>

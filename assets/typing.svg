@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="112" viewBox="0 0 620 112" role="img" aria-labelledby="title">
+  <title id="title">Production-grade AI and full stack. Distributed systems and concurrency. Performance first. Ship the product.</title>
+  <defs>
+    <clipPath id="line-1"><rect class="reveal first" width="620" height="38"/></clipPath>
+    <clipPath id="line-2"><rect class="reveal second" y="38" width="620" height="34"/></clipPath>
+    <clipPath id="line-3"><rect class="reveal third" y="72" width="620" height="40"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: type 1s steps(36, end) both; transform-origin: 0 0; }
+      .second { animation-delay: .95s; }
+      .third { animation-delay: 1.9s; }
+    }
+    @keyframes type { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+  <g fill="#5CFFA0" stroke="#0B120E" stroke-width="4" stroke-linejoin="round" paint-order="stroke" font-family="Consolas, Liberation Mono, monospace" font-size="25" font-weight="700">
+    <text x="31" y="27" clip-path="url(#line-1)">Production-grade AI + full stack</text>
+    <text x="31" y="61" clip-path="url(#line-2)">Distributed systems · concurrency</text>
+    <text x="31" y="95" clip-path="url(#line-3)">Performance first. Ship the product.</text>
+  </g>
+</svg>
