@@ -64,7 +64,7 @@
       <text x="529" y="62" fill="#B08D57" font-family="Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2">THE LAST ENGINEER STANDING</text>
       <text x="529" y="130" fill="#D7E3DC" font-family="Georgia, serif" font-size="65" font-weight="700">Meet Kapadia</text>
       <path d="M451 146h156m-80 0 2-2 2 2-2 2Z" fill="none" stroke="#B08D57"/>
-      <text x="529" y="179" fill="#D7E3DC" font-family="system-ui, sans-serif" font-size="23">Software Engineer · AI Systems ·</text>
+      <text x="529" y="179" fill="#D7E3DC" font-family="system-ui, sans-serif" font-size="23">Software Engineer · AI Systems</text>
       <text x="529" y="207" fill="#D7E3DC" font-family="system-ui, sans-serif" font-size="23">Full Stack Product Engineering</text>
     </g>
   </g>

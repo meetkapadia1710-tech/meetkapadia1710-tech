@@ -1,7 +1,7 @@
 # Maintaining the profile
 
 The README is the public profile. The Python validator and GitHub Actions workflows
-maintain the seven SVGs served from the `output` branch. Python 3.9 or newer is
+maintain the six SVGs served from the `output` branch. Python 3.9 or newer is
 required; the validator and tests use only the standard library.
 
 ## Theme
@@ -12,17 +12,23 @@ The Doctor Doom palette uses near-black backgrounds (`#070B09`, `#0B120E`), hood
 for danger accents.
 
 - `assets/header.svg`, `assets/footer.svg`, and `assets/divider.svg` contain the original
-  vector artwork. `assets/typing.svg` keeps the typing lines local and transparent.
-  The rain and typing respect reduced-motion preferences.
-- `README.md` sets the badge and LeetCode palettes and selects dark skill icons.
-- `.github/workflows/snake.yml` sets the stats, languages, streak, and snake colors.
+  vector artwork. `assets/typing.svg` centers the three local typing lines on a
+  transparent background. The rain and typing respect reduced-motion preferences.
+- `README.md` centers the artwork and cards with a 760 px cap, stacks the telemetry
+  cards at equal width, and links the quick navigation to named section anchors.
+  Featured Projects uses stacked details and More Builds uses two columns for
+  narrow screens. Badge colors and the live LeetCode card are set in the README.
+- `.github/workflows/snake.yml` sets the stats, languages, and snake colors. The
+  stats card hides rank and stars. Both snakes use `#0F1A14` for empty cells.
   `scripts/set_snake_background.py` adds a dark panel and reduced-motion support
   to both snake SVGs.
 - `scripts/generate_activity_graph.py` sets the activity graph palette.
-- `scripts/generate_doomsday_countdown.py` owns the `RELEASE_DATE` constant for the
-  [U.S. theatrical release](https://movies.disney.com/avengers-doomsday). The
-  generator counts down by UTC calendar day and switches to “NOW IN THEATERS”
-  on release day. `assets/doomsday-countdown.svg` is the committed preview.
+- The `CARD_DATES` constant in `scripts/generate_doomsday_countdown.py` holds the
+  [U.S. theatrical release](https://movies.disney.com/avengers-doomsday) and
+  internship switch dates. The card counts down by UTC calendar day, shows
+  “NOW IN THEATERS” from December 18 through December 31, 2026, and shows
+  “OPEN TO SDE & FULL-STACK INTERNSHIPS” from January 1, 2027 onward.
+  `assets/doomsday-countdown.svg` is the committed preview.
   Update Doomsday Countdown publishes `doomsday-countdown.svg` to `output` daily
   at 00:11 UTC. The full card workflow also generates the countdown so it stays
   in the output bundle during a full publish.
@@ -67,7 +73,7 @@ selected pushes to `main`, or manually from the repository's Actions tab.
 Scheduled execution times may be delayed by GitHub.
 
 The generation job has read-only repository access. It runs tests, generates all
-seven cards, validates them, and uploads a short-lived artifact. A separate job
+six cards, validates them, and uploads a short-lived artifact. A separate job
 downloads that artifact and publishes it to `output` with write permission.
 Only runs from `main` can publish; manual runs from other branches generate an
 artifact for inspection. A failure before publication leaves existing cards intact.
