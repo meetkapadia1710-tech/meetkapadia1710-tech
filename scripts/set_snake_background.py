@@ -1,4 +1,4 @@
-"""Give Platane's transparent snake SVGs a dark panel in both GitHub themes."""
+"""Give Platane's snake SVGs dark panels and reduced-motion support."""
 import argparse
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -22,6 +22,9 @@ def main():
             'x': x, 'y': y, 'width': width, 'height': height,
             'rx': '12', 'fill': '#070B09',
         }))
+        ET.SubElement(root, SVG + 'style').text = (
+            '@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }'
+        )
         tree.write(path, encoding='utf-8')
 
 

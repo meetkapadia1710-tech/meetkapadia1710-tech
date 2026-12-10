@@ -16,7 +16,8 @@ for danger accents.
   The rain and typing respect reduced-motion preferences.
 - `README.md` sets the badge and LeetCode palettes and selects dark skill icons.
 - `.github/workflows/snake.yml` sets the stats, languages, streak, and snake colors.
-  `scripts/set_snake_background.py` adds the dark panel to both snake SVGs.
+  `scripts/set_snake_background.py` adds a dark panel and reduced-motion support
+  to both snake SVGs.
 - `scripts/generate_activity_graph.py` sets the activity graph palette.
 - `scripts/generate_doomsday_countdown.py` owns the `RELEASE_DATE` constant for the
   [U.S. theatrical release](https://movies.disney.com/avengers-doomsday). The

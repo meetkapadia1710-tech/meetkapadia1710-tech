@@ -8,7 +8,7 @@
 
 <br/>
 
-<img alt="Avengers: Doomsday theatrical release countdown" src="assets/doomsday-countdown.svg" width="380"/>
+<img alt="Avengers: Doomsday theatrical release countdown" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/doomsday-countdown.svg" width="380"/>
 
 <br/>
 
@@ -312,7 +312,7 @@ Design and delivery of production web platforms for real clients across industri
 <a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-2FBF71?style=for-the-badge&labelColor=0B120E"/></a>
 </p>
 
-<img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&font=Fira%20Code&colors=070B09,0B120E,D7E3DC,8FA39A,2FBF71,5CFFA0,B08D57,14532D" width="460"/>
+<img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&animation=false&font=Fira%20Code&colors=070B09,0B120E,D7E3DC,8FA39A,2FBF71,5CFFA0,B08D57,14532D" width="460"/>
 
 </div>
 
