@@ -38,7 +38,7 @@
   <img alt="Animated snake tracing the GitHub contribution calendar" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" width="760"/>
 </picture>
 
-<p><img src="assets/last-signal.svg" alt="Last Signal: most recently pushed public GitHub repository and push date" width="760"/></p>
+<p><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/last-signal.svg" alt="Last Signal: most recently pushed public GitHub repository and push date" width="760"/></p>
 
 </div>
 

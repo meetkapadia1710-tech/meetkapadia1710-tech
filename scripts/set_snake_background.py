@@ -25,6 +25,17 @@ def main():
         ET.SubElement(root, SVG + 'style').text = (
             '@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }'
         )
+        title = ET.Element(SVG + 'title', {'id': 'profile-title'})
+        title.text = 'GitHub contribution snake'
+        description = root.find(SVG + 'desc')
+        if description is None:
+            description = ET.SubElement(root, SVG + 'desc')
+        description.set('id', 'profile-description')
+        description.text = ('An animated snake traces the GitHub contribution calendar. '
+                            'Generated with Platane/snk.')
+        root.insert(0, title)
+        root.set('role', 'img')
+        root.set('aria-labelledby', 'profile-title profile-description')
         tree.write(path, encoding='utf-8')
 
 
