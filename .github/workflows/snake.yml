@@ -124,3 +124,15 @@ jobs:
           allow_empty_commit: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Retire the streak card from output
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          path=github-streak-stats.svg
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/contents?ref=output" \
+            --jq '.[] | select(.path == "github-streak-stats.svg") | .sha')
+          if [ -n "$sha" ]; then
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/contents/$path" \
+              -f branch=output -f sha="$sha" -f message="Retire the streak card" --silent
+          fi
