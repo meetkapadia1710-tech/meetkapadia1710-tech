@@ -1,0 +1,62 @@
+name: Update Doomsday Countdown
+
+on:
+  schedule:
+    - cron: "11 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Use the same publishing lock as the activity and full card workflows.
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Generate and validate countdown
+        run: |
+          python3 scripts/generate_doomsday_countdown.py
+          python3 scripts/validate_profile_assets.py dist --asset doomsday-countdown.svg
+
+      - name: Upload validated countdown
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: doomsday-countdown
+          path: dist/doomsday-countdown.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Download validated countdown
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: doomsday-countdown
+          path: dist
+
+      - name: Publish countdown
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_files: true
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

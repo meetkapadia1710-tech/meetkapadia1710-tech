@@ -20,7 +20,7 @@ def main():
         x, y, width, height = root.attrib['viewBox'].split()
         root.insert(0, ET.Element(SVG + 'rect', {
             'x': x, 'y': y, 'width': width, 'height': height,
-            'rx': '12', 'fill': '#0A0A0A',
+            'rx': '12', 'fill': '#070B09',
         }))
         tree.write(path, encoding='utf-8')
 

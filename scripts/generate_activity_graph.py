@@ -72,7 +72,7 @@ def fetch_days(username, token, now=None):
 def render_graph(username, days):
     if not days:
         raise ValueError('Cannot render an empty contribution calendar')
-    left, right, top, bottom = 65, 1035, 90, 235
+    left, right, top, bottom = 62, 708, 94, 237
     peak = max(count for _, count in days)
     ceiling = max(4, math.ceil(peak / 4) * 4)
     points = [
@@ -85,31 +85,31 @@ def render_graph(username, days):
     title = f'{username} — Contribution Activity'
     description = f'{total} contributions from {days[0][0]} to {days[-1][0]} (UTC)'
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" '
-        'viewBox="0 0 1100 300" role="img" aria-labelledby="title description">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" '
+        'viewBox="0 0 760 300" role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(title)}</title>',
         f'<desc id="description">{escape(description)}</desc>',
-        '<rect width="1100" height="300" rx="12" fill="#0A0A0A"/>',
+        '<rect width="760" height="300" rx="12" fill="#070B09"/>',
         '<g font-family="Consolas, Liberation Mono, monospace">',
-        '<text x="35" y="37" fill="#FFB000" font-size="21" font-weight="600">Contribution Activity</text>',
-        f'<text x="35" y="62" fill="#9CA3AF" font-size="13">{escape(description)}</text>',
+        '<text x="24" y="38" fill="#2FBF71" font-size="25" font-weight="600">Contribution Activity</text>',
+        f'<text x="24" y="66" fill="#D7E3DC" font-size="18">{escape(description)}</text>',
     ]
     for index in range(5):
         value = ceiling * index // 4
         y = bottom - index * (bottom - top) / 4
         parts.extend([
-            f'<path d="M{left},{y:.1f} H{right}" stroke="#262626" fill="none"/>',
-            f'<text x="{left - 12}" y="{y + 4:.1f}" text-anchor="end" fill="#9CA3AF" font-size="12">{value}</text>',
+            f'<path d="M{left},{y:.1f} H{right}" stroke="#4A5A53" fill="none"/>',
+            f'<text x="{left - 12}" y="{y + 5:.1f}" text-anchor="end" fill="#D7E3DC" font-size="17">{value}</text>',
         ])
     parts.extend([
-        f'<polygon points="{left},{bottom} {coordinates} {points[-1][0]:.1f},{bottom}" fill="#C2410C" fill-opacity="0.18"/>',
-        f'<polyline points="{coordinates}" fill="none" stroke="#FFB000" stroke-width="2.5" stroke-linejoin="round"/>',
+        f'<polygon points="{left},{bottom} {coordinates} {points[-1][0]:.1f},{bottom}" fill="#14532D" fill-opacity="0.32"/>',
+        f'<polyline points="{coordinates}" fill="none" stroke="#2FBF71" stroke-width="3" stroke-linejoin="round"/>',
     ])
     for (day, count), (x, y) in zip(days, points):
-        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#E11D1D"><title>{day}: {count} contributions</title></circle>')
+        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="#B08D57"><title>{day}: {count} contributions</title></circle>')
     for index in sorted(set(range(0, len(days), 5)) | {len(days) - 1}):
         day = days[index][0]
-        parts.append(f'<text x="{points[index][0]:.1f}" y="260" text-anchor="middle" fill="#9CA3AF" font-size="12">{day:%d %b}</text>')
+        parts.append(f'<text x="{points[index][0]:.1f}" y="267" text-anchor="middle" fill="#D7E3DC" font-size="18">{day:%d %b}</text>')
     parts.append('</g></svg>')
     return '\n'.join(parts)
 
