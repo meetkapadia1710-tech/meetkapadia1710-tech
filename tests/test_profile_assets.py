@@ -25,7 +25,7 @@ class ProfileAssetTests(unittest.TestCase):
         self.replace(f'<svg xmlns="http://www.w3.org/2000/svg">{content}</svg>')
 
     def test_complete_valid_assets(self):
-        self.assertEqual(assets.validate_assets(self.directory), 6)
+        self.assertEqual(assets.validate_assets(self.directory), 5)
 
     def test_missing_asset_blocks_publication(self):
         (self.directory / assets.EXPECTED_ASSETS[0]).unlink()
@@ -102,7 +102,7 @@ class ProfileAssetTests(unittest.TestCase):
         ]:
             with self.subTest(content=content):
                 self.replace_content(content)
-                self.assertEqual(assets.validate_assets(self.directory), 6)
+                self.assertEqual(assets.validate_assets(self.directory), 5)
 
     def test_error_messages_with_split_text_and_whitespace(self):
         for content in [
@@ -121,7 +121,7 @@ class ProfileAssetTests(unittest.TestCase):
         command = [sys.executable, '-B', str(Path(assets.__file__)), str(self.directory)]
         result = subprocess.run(command, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn('Validated all 6', result.stdout)
+        self.assertIn('Validated all 5', result.stdout)
         self.replace_content('<text/>')
         result = subprocess.run(command, capture_output=True, text=True)
         self.assertEqual(result.returncode, 1)

@@ -10,7 +10,6 @@ EXPECTED_ASSETS = (
     'github-contribution-grid-snake-dark.svg',
     'github-stats.svg',
     'github-top-langs.svg',
-    'github-streak-stats.svg',
     'github-activity-graph.svg',
 )
 SVG = '{http://www.w3.org/2000/svg}'

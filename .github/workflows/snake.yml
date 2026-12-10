@@ -37,8 +37,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%235CFFA0&color_dots=%234A5A53,%230E3B20,%2314532D,%232FBF71,%235CFFA0
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%235CFFA0&color_dots=%230B120E,%230E3B20,%2314532D,%232FBF71,%235CFFA0
+            dist/github-contribution-grid-snake.svg?color_snake=%235CFFA0&color_dots=%230F1A14,%230E3B20,%2314532D,%232FBF71,%235CFFA0
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%235CFFA0&color_dots=%230F1A14,%230E3B20,%2314532D,%232FBF71,%235CFFA0
 
       - name: Style the snake SVGs and support reduced motion
         run: python3 scripts/set_snake_background.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
@@ -47,29 +47,35 @@ jobs:
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=070B09&title_color=2FBF71&text_color=D7E3DC&icon_color=B08D57&ring_color=2FBF71&hide_border=true&disable_animations=true
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=stars&card_width=460&bg_color=070B09&title_color=2FBF71&text_color=D7E3DC&icon_color=B08D57&hide_border=true&disable_animations=true
           path: dist/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           # Use the core bundled in the action's frozen lockfile (currently 2.2.0).
           core_version: ""
           fail_on_error: "true"
 
+      - name: Remove hidden rank from the stats SVG title
+        # The pinned renderer hides the rank graphic but leaves it in the SVG title.
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          path = Path('dist/github-stats.svg')
+          svg = path.read_text(encoding='utf-8')
+          svg = re.sub(r', Rank: [A-Z][+-]?(?=</title>)', '', svg)
+          path.write_text(svg, encoding='utf-8')
+          PY
+
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&bg_color=070B09&title_color=2FBF71&text_color=D7E3DC&icon_color=B08D57&hide_border=true&langs_count=8&disable_animations=true
+          options: username=${{ github.repository_owner }}&layout=compact&card_width=460&bg_color=070B09&title_color=2FBF71&text_color=D7E3DC&icon_color=B08D57&hide_border=true&langs_count=8&disable_animations=true
           path: dist/github-top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           core_version: ""
           fail_on_error: "true"
-
-      - name: Generate streak stats card
-        uses: DenverCoder1/github-readme-streak-stats@d855de1a23fe45bdda5ffbc28a6d4b80b0f107e1 # main, reviewed 2026-10-07
-        with:
-          options: user=${{ github.repository_owner }}&background=070B09&ring=2FBF71&fire=B08D57&currStreakNum=2FBF71&currStreakLabel=2FBF71&sideNums=D7E3DC&sideLabels=D7E3DC&dates=D7E3DC&stroke=4A5A53&hide_border=true&disable_animations=true
-          path: dist/github-streak-stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate contribution activity graph
         env:
