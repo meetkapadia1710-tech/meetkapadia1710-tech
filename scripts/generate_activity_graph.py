@@ -89,27 +89,27 @@ def render_graph(username, days):
         'viewBox="0 0 1100 300" role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(title)}</title>',
         f'<desc id="description">{escape(description)}</desc>',
-        '<rect width="1100" height="300" rx="12" fill="#0d1117"/>',
-        '<g font-family="Segoe UI, Arial, sans-serif">',
-        '<text x="35" y="37" fill="#c4b5fd" font-size="21" font-weight="600">Contribution Activity</text>',
-        f'<text x="35" y="62" fill="#9ca3af" font-size="13">{escape(description)}</text>',
+        '<rect width="1100" height="300" rx="12" fill="#0A0A0A"/>',
+        '<g font-family="Consolas, Liberation Mono, monospace">',
+        '<text x="35" y="37" fill="#FFB000" font-size="21" font-weight="600">Contribution Activity</text>',
+        f'<text x="35" y="62" fill="#9CA3AF" font-size="13">{escape(description)}</text>',
     ]
     for index in range(5):
         value = ceiling * index // 4
         y = bottom - index * (bottom - top) / 4
         parts.extend([
-            f'<path d="M{left},{y:.1f} H{right}" stroke="#21262d" fill="none"/>',
-            f'<text x="{left - 12}" y="{y + 4:.1f}" text-anchor="end" fill="#9ca3af" font-size="12">{value}</text>',
+            f'<path d="M{left},{y:.1f} H{right}" stroke="#262626" fill="none"/>',
+            f'<text x="{left - 12}" y="{y + 4:.1f}" text-anchor="end" fill="#9CA3AF" font-size="12">{value}</text>',
         ])
     parts.extend([
-        f'<polygon points="{left},{bottom} {coordinates} {points[-1][0]:.1f},{bottom}" fill="#8b5cf6" fill-opacity="0.12"/>',
-        f'<polyline points="{coordinates}" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linejoin="round"/>',
+        f'<polygon points="{left},{bottom} {coordinates} {points[-1][0]:.1f},{bottom}" fill="#C2410C" fill-opacity="0.18"/>',
+        f'<polyline points="{coordinates}" fill="none" stroke="#FFB000" stroke-width="2.5" stroke-linejoin="round"/>',
     ])
     for (day, count), (x, y) in zip(days, points):
-        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#c4b5fd"><title>{day}: {count} contributions</title></circle>')
+        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#E11D1D"><title>{day}: {count} contributions</title></circle>')
     for index in sorted(set(range(0, len(days), 5)) | {len(days) - 1}):
         day = days[index][0]
-        parts.append(f'<text x="{points[index][0]:.1f}" y="260" text-anchor="middle" fill="#9ca3af" font-size="12">{day:%d %b}</text>')
+        parts.append(f'<text x="{points[index][0]:.1f}" y="260" text-anchor="middle" fill="#9CA3AF" font-size="12">{day:%d %b}</text>')
     parts.append('</g></svg>')
     return '\n'.join(parts)
 

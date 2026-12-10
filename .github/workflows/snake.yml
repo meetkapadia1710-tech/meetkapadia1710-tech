@@ -37,14 +37,17 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23FFB000&color_dots=%23262626,%233D1D0F,%23C2410C,%23E11D1D,%23FFB000
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FFB000&color_dots=%23111111,%233D1D0F,%23C2410C,%23E11D1D,%23FFB000
+
+      - name: Add dark backgrounds to the snake SVGs
+        run: python3 scripts/set_snake_background.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
 
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0A0A0A&title_color=FFB000&text_color=9CA3AF&icon_color=E11D1D&ring_color=FFB000&hide_border=true
           path: dist/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           # Use the core bundled in the action's frozen lockfile (currently 2.2.0).
@@ -55,7 +58,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&langs_count=8
+          options: username=${{ github.repository_owner }}&layout=compact&bg_color=0A0A0A&title_color=FFB000&text_color=9CA3AF&icon_color=E11D1D&hide_border=true&langs_count=8
           path: dist/github-top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           core_version: ""
@@ -64,7 +67,7 @@ jobs:
       - name: Generate streak stats card
         uses: DenverCoder1/github-readme-streak-stats@d855de1a23fe45bdda5ffbc28a6d4b80b0f107e1 # main, reviewed 2026-10-07
         with:
-          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true
+          options: user=${{ github.repository_owner }}&background=0A0A0A&ring=FFB000&fire=E11D1D&currStreakNum=FFB000&currStreakLabel=FFB000&sideNums=9CA3AF&sideLabels=9CA3AF&dates=9CA3AF&stroke=262626&hide_border=true
           path: dist/github-streak-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
