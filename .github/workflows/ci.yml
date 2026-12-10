@@ -22,6 +22,13 @@ jobs:
       - name: Test asset validation
         run: python3 -m unittest discover -s tests -v
 
+      - name: Verify committed theme artwork
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          python3 scripts/generate_profile_art.py
+          node scripts/generate_tech_icons.mjs
+          git diff --exit-code -- assets
+
       - name: Validate GitHub Actions workflows
         env:
           ACTIONLINT_VERSION: "1.7.7"

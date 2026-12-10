@@ -1,23 +1,34 @@
 # Maintaining the profile
 
 The README is the public profile. The Python validator and GitHub Actions workflows
-maintain the six SVGs served from the `output` branch. Python 3.9 or newer is
+maintain the SVGs served from the `output` branch. Python 3.9 or newer is
 required; the validator and tests use only the standard library.
 
 ## Theme
 
 The Doctor Doom palette uses near-black backgrounds (`#070B09`, `#0B120E`), hood green
 (`#14532D`, `#0E3B20`), emerald glow (`#2FBF71`, `#5CFFA0`), steel (`#8FA39A`, `#C5D1CB`,
-`#4A5A53`), bronze trim (`#B08D57`), and pale text (`#D7E3DC`). `#8B1A1A` is reserved
-for danger accents.
+`#4A5A53`), bronze trim (`#B08D57`), and pale text (`#D7E3DC`). Light variants use
+parchment (`#EEF2EE`), hood-green text, and bronze accents (`#8A6A35`).
 
 - `assets/header.svg`, `assets/footer.svg`, and `assets/divider.svg` contain the original
-  vector artwork. `assets/typing.svg` centers the three local typing lines on a
-  transparent background. The rain and typing respect reduced-motion preferences.
+  vector artwork. Their light variants and the section headers use picture
+  sources selected by color scheme. Rain, the brief header flash, the typing
+  lines, and the About boot sequence respect reduced-motion preferences.
 - `README.md` centers the artwork and cards with a 760 px cap, stacks the telemetry
   cards at equal width, and links the quick navigation to named section anchors.
-  Featured Projects uses stacked details and More Builds uses two columns for
-  narrow screens. Badge colors and the live LeetCode card are set in the README.
+  Featured Projects and More Builds use two-column dossier grids. Full details
+  preserve each project's fields and links below its grid.
+- `data/projects.json` stores the dossier copy and links. `scripts/generate_profile_art.py`
+  regenerates dossiers, section headers, light variants, and the boot sequence.
+  `scripts/generate_tech_icons.mjs` builds local technology rows from the pinned
+  CC0 Simple Icons package. Java and VS Code use monograms.
+- `assets/social-preview.png` is the static 1280×640 export of the dark header,
+  framed on the theme background and ready for GitHub social preview settings.
+- Last Signal reports the latest public push for the profile owner, including
+  the profile repository itself. `scripts/generate_last_signal.py` runs in the
+  existing daily countdown workflow using its built-in token. A failed request
+  leaves the previous SVG on `output`. The committed copy is a local snapshot.
 - `.github/workflows/snake.yml` sets the stats, languages, and snake colors. The
   stats card hides rank and stars. Both snakes use `#0F1A14` for empty cells.
   `scripts/set_snake_background.py` adds a dark panel and reduced-motion support
@@ -53,12 +64,17 @@ python scripts/generate_doomsday_countdown.py --output assets/doomsday-countdown
 From the repository root, run:
 
 ```sh
+npm ci --ignore-scripts --no-audit --no-fund
+python scripts/generate_profile_art.py
+node scripts/generate_tech_icons.mjs
+git diff --exit-code -- assets
 python -m unittest discover -s tests -v
 python scripts/validate_profile_assets.py dist
 python scripts/validate_profile_assets.py dist --asset doomsday-countdown.svg
+python scripts/validate_profile_assets.py dist --asset last-signal.svg
 ```
 
-Both validation commands require generated SVGs in `dist/`. Validation exits with status 1 if
+The validation commands require generated SVGs in `dist/`. Validation exits with status 1 if
 an expected asset is missing, empty, malformed, an error card, or lacks basic
 renderable content. The tests create their own temporary assets.
 
@@ -105,7 +121,7 @@ so a commit may take longer than 15 minutes to appear. Local commits must be pus
 to GitHub and qualify for the contribution calendar before they can appear.
 
 This lightweight workflow generates and validates only `github-activity-graph.svg`.
-Publication preserves the other files in `output`, and both publishing workflows
+Publication preserves the other files in `output`, and the publishing workflows
 share a concurrency group to prevent concurrent writes. Read-only generation and
 write access restricted to publication also apply to these refreshes. API failures
 leave the previous graph intact. The full card workflow continues its existing

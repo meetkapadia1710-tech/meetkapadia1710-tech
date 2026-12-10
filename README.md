@@ -1,6 +1,9 @@
 <div align="center">
 
-<img alt="Meet Kapadia, last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering." src="assets/header.svg" width="760"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header.svg" alt="Meet Kapadia, last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering." width="760"/>
+</picture>
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
   <img src="assets/typing.svg" alt="Building production-grade AI + full-stack systems. Distributed systems · concurrency · performance. Rule the stack. Ship the product." width="760"/>
@@ -35,15 +38,27 @@
   <img alt="Animated snake tracing the GitHub contribution calendar" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" width="760"/>
 </picture>
 
+<p><img src="assets/last-signal.svg" alt="Last Signal: most recently pushed public GitHub repository and push date" width="760"/></p>
+
 </div>
 
 <br/>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="about-me"></a><a name="-survivor-profile"></a>
+<a name="about-me"></a><a name="-survivor-profile"></a><a name="-behind-the-mask--about"></a>
 
-## 🛡️ BEHIND THE MASK · About
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/about-me-light.svg">
+  <img src="assets/headings/about-me.svg" alt="🛡️ BEHIND THE MASK · About" width="760"/>
+</picture>
+</h2>
+
+<div align="center"><img src="assets/boot.svg" alt="About Meet Kapadia: role, education, location, and roles open to" width="760"/></div>
 
 ```yaml
 name: "Meet Kapadia"
@@ -58,124 +73,168 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 <div align="center">
 
-<a name="open-to"></a><a name="-open-for-deployment"></a>
+<a name="open-to"></a><a name="-open-for-deployment"></a><a name="-open-to-command--open-to"></a>
 
-### ⚔️ OPEN TO COMMAND · Open To
+<h3 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/open-to-light.svg">
+  <img src="assets/headings/open-to.svg" alt="⚔️ OPEN TO COMMAND · Open To" width="760"/>
+</picture>
+</h3>
 **Software Engineer Internships (SDE)** • **Full-Stack Engineering Roles**<br/>
 **AI/ML & Applied LLM Engineering** • **Systems & Backend Engineering**<br/>
 **Open Source Collaboration**
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="featured-projects"></a><a name="-fortified-builds"></a>
+<a name="featured-projects"></a><a name="-fortified-builds"></a><a name="-conquests--featured-projects"></a>
 
-## 🏰 CONQUESTS · Featured Projects
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/featured-projects-light.svg">
+  <img src="assets/headings/featured-projects.svg" alt="🏰 CONQUESTS · Featured Projects" width="760"/>
+</picture>
+</h2>
+
+<table width="760" align="center">
+  <tr>
+    <td width="50%" align="center"><img src="assets/projects/repograde.svg" alt="RepoGrade — AI-Powered GitHub Repository Intelligence Platform dossier" width="100%"/></td>
+    <td width="50%" align="center"><img src="assets/projects/jarvis.svg" alt="J.A.R.V.I.S — Offline-First Voice AI Assistant dossier" width="100%"/></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/Engram"><img src="assets/projects/engram.svg" alt="Engram — Memory Platform for AI Agents dossier" width="100%"/></a></td>
+    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/deal-intelligence-agent"><img src="assets/projects/dealai.svg" alt="DealAI — Persistent-Memory Sales Intelligence dossier" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/PickleRage_Booking"><img src="assets/projects/playhub.svg" alt="PlayHub — Cross-Platform Turf Booking Application dossier" width="100%"/></a></td>
+    <td width="50%" align="center"><img src="assets/projects/paymatrix.svg" alt="PayMatrix — Group Expense Settlement with AI Bill Scanning dossier" width="100%"/></td>
+  </tr>
+</table>
 
 <details>
-<summary><b>▸ RepoGrade — AI-Powered GitHub Repository Intelligence Platform</b></summary>
+<summary>Full details</summary>
 
+### ▸ RepoGrade — AI-Powered GitHub Repository Intelligence Platform
 
 A full monorepo platform that crawls GitHub repositories, scores them, and auto-generates or updates READMEs grounded in the actual codebase — built for repo owners, evaluators, recruiters, and organizations alike.
 
-- **Stack** · Turborepo · Next.js · Plasmo Browser Extension · GitHub Action · Drizzle ORM · PostgreSQL · Octokit GraphQL · Inngest · Upstash Redis · Auth.js · Google Gemini API
-- **Scale** · Multi-surface monorepo — web app, browser extension, and CI/CD GitHub Action, all sharing a unified core
-- **Performance** · Background job orchestration via Inngest with Redis-backed caching to minimize redundant GitHub API calls
-- **Security** · Auth.js session management, scoped GitHub OAuth, and server-side Gemini calls to keep credentials off the client
-- **Impact** · Equal-weight dual-purpose tool — repository rating *and* AI README generation as first-class features
-- **Source** · Not currently available through a public GitHub repository
+| Details |
+|---|
+| **Stack**<br/>Turborepo · Next.js · Plasmo Browser Extension · GitHub Action · Drizzle ORM · PostgreSQL · Octokit GraphQL · Inngest · Upstash Redis · Auth.js · Google Gemini API |
+| **Scale**<br/>Multi-surface monorepo — web app, browser extension, and CI/CD GitHub Action, all sharing a unified core |
+| **Performance**<br/>Background job orchestration via Inngest with Redis-backed caching to minimize redundant GitHub API calls |
+| **Security**<br/>Auth.js session management, scoped GitHub OAuth, and server-side Gemini calls to keep credentials off the client |
+| **Impact**<br/>Equal-weight dual-purpose tool — repository rating *and* AI README generation as first-class features |
+| **Source**<br/>Not currently available through a public GitHub repository |
 
 RepoGrade was engineered as a production monorepo from day one — shared types across the extension, web app, and Action, with an AI backend that grounds every generated artifact in real parsed source rather than generic templates.
 
-</details>
-
-<details>
-<summary><b>▸ J.A.R.V.I.S — Offline-First Voice AI Assistant</b></summary>
-
+### ▸ J.A.R.V.I.S — Offline-First Voice AI Assistant
 
 A modular, offline-first, voice-controlled personal AI assistant built solo in Python, with a live control-surface dashboard and a hardened concurrency model.
 
-- **Stack** · Python · FastAPI + WebSocket · Groq / Ollama / OpenAI / Gemini (swappable brain) · Whisper / faster-whisper · Kokoro / Piper / Edge TTS
-- **Scale** · 9-module architecture (brain, voice, tools, memory, conversation, events, server, config) · 29 orchestrated tools
-- **Performance** · Streaming sentence-level TTS synthesis with barge-in, latency instrumentation across the full pipeline
-- **Security** · Atomic writes, locked singletons, config validation, and a production-hardening pass for loop resilience
-- **Impact** · Fully offline-capable personal assistant with semantic long-term memory and RAG over personal documents
-- **Source** · Not currently available through a public GitHub repository
+| Details |
+|---|
+| **Stack**<br/>Python · FastAPI + WebSocket · Groq / Ollama / OpenAI / Gemini (swappable brain) · Whisper / faster-whisper · Kokoro / Piper / Edge TTS |
+| **Scale**<br/>9-module architecture (brain, voice, tools, memory, conversation, events, server, config) · 29 orchestrated tools |
+| **Performance**<br/>Streaming sentence-level TTS synthesis with barge-in, latency instrumentation across the full pipeline |
+| **Security**<br/>Atomic writes, locked singletons, config validation, and a production-hardening pass for loop resilience |
+| **Impact**<br/>Fully offline-capable personal assistant with semantic long-term memory and RAG over personal documents |
+| **Source**<br/>Not currently available through a public GitHub repository |
 
 Identified and resolved two real concurrency bugs during hardening — a speech-contention race without a global lock, and an auto-memory dedup race against stale snapshots — the kind of systems-level debugging that separates a demo from a product.
 
-</details>
-
-<details>
-<summary><b>▸ Engram — Memory Platform for AI Agents</b></summary>
+### ▸ Engram — Memory Platform for AI Agents
 
 A self-hostable memory layer that helps AI applications retain and retrieve context across sessions, with workspaces, a knowledge graph, and a web dashboard.
 
-- **Stack** · Python · FastAPI · Next.js 15 · React 19 · Supermemory Local · Docker Compose
-- **Memory** · Semantic search, temporal context, entity relationships, and cited RAG context assembly
-- **Platform** · Agent orchestration, event-driven workflows, plugins, and workspace management
-- **Developer tools** · Python, TypeScript, and Go SDKs, plus a Python CLI
-- **Repository** · [github.com/meetkapadia1710-tech/Engram](https://github.com/meetkapadia1710-tech/Engram)
+| Details |
+|---|
+| **Stack**<br/>Python · FastAPI · Next.js 15 · React 19 · Supermemory Local · Docker Compose |
+| **Memory**<br/>Semantic search, temporal context, entity relationships, and cited RAG context assembly |
+| **Platform**<br/>Agent orchestration, event-driven workflows, plugins, and workspace management |
+| **Developer tools**<br/>Python, TypeScript, and Go SDKs, plus a Python CLI |
+| **Repository**<br/>[github.com/meetkapadia1710-tech/Engram](https://github.com/meetkapadia1710-tech/Engram) |
 
-</details>
-
-<details>
-<summary><b>▸ DealAI — Persistent-Memory Sales Intelligence</b></summary>
-
+### ▸ DealAI — Persistent-Memory Sales Intelligence
 
 An AI sales assistant that remembers every interaction, tracks objections and stakeholder concerns, and generates strategic recommendations — built at HackBaroda.
 
-- **Stack** · React 18 · TypeScript · Zustand · Node.js/Express · Prisma + SQLite · Groq · Hindsight · Clerk
-- **Features** · Deal tracking, interaction history, memory-grounded chat, response comparison, reflection, and analytics
-- **Performance** · Groq-backed low-latency inference with a dark industrial UI for real-time interaction
-- **Security** · Clerk-managed authentication with scoped API access
-- **Impact** · Before/After memory comparison as the central demo feature — makes persistent memory tangible in a live pitch
-- **Repository** · [github.com/meetkapadia1710-tech/deal-intelligence-agent](https://github.com/meetkapadia1710-tech/deal-intelligence-agent)
+| Details |
+|---|
+| **Stack**<br/>React 18 · TypeScript · Zustand · Node.js/Express · Prisma + SQLite · Groq · Hindsight · Clerk |
+| **Features**<br/>Deal tracking, interaction history, memory-grounded chat, response comparison, reflection, and analytics |
+| **Performance**<br/>Groq-backed low-latency inference with a dark industrial UI for real-time interaction |
+| **Security**<br/>Clerk-managed authentication with scoped API access |
+| **Impact**<br/>Before/After memory comparison as the central demo feature — makes persistent memory tangible in a live pitch |
+| **Repository**<br/>[github.com/meetkapadia1710-tech/deal-intelligence-agent](https://github.com/meetkapadia1710-tech/deal-intelligence-agent) |
 
 Built around the mandatory Hindsight (vectorize-io) memory layer, using its three core primitives — retain, recall, and reflect — to turn raw conversation history into strategic sales insight.
 
-</details>
-
-<details>
-<summary><b>▸ PlayHub — Cross-Platform Turf Booking Application</b></summary>
-
+### ▸ PlayHub — Cross-Platform Turf Booking Application
 
 A mobile-first cricket and pickleball court-booking app for Android and the web, with real-time availability, Google sign-in, payments, and an admin dashboard.
 
-- **Stack** · React 19 · TypeScript · React Router · Capacitor 8 · Firebase · Razorpay · Google Wallet · Leaflet · Vite · Vitest
-- **Scale** · Multi-venue booking across cricket & pickleball courts, three role tiers, full owner/admin dashboards
-- **Real-time updates** · Firestore subscriptions keep the court availability grid in sync; Cloud Functions handle payments and wallet passes
-- **Security** · RS256-signed Google Wallet passes, Razorpay-secured payment flow, role-gated navigation
-- **Impact** · End-to-end booking flow from discovery to payment to digital-wallet pass issuance
-- **Repository** · [github.com/meetkapadia1710-tech/PickleRage_Booking](https://github.com/meetkapadia1710-tech/PickleRage_Booking)
+| Details |
+|---|
+| **Stack**<br/>React 19 · TypeScript · React Router · Capacitor 8 · Firebase · Razorpay · Google Wallet · Leaflet · Vite · Vitest |
+| **Scale**<br/>Multi-venue booking across cricket & pickleball courts, three role tiers, full owner/admin dashboards |
+| **Real-time updates**<br/>Firestore subscriptions keep the court availability grid in sync; Cloud Functions handle payments and wallet passes |
+| **Security**<br/>RS256-signed Google Wallet passes, Razorpay-secured payment flow, role-gated navigation |
+| **Impact**<br/>End-to-end booking flow from discovery to payment to digital-wallet pass issuance |
+| **Repository**<br/>[github.com/meetkapadia1710-tech/PickleRage_Booking](https://github.com/meetkapadia1710-tech/PickleRage_Booking) |
 
 Available as a Capacitor Android app and a progressive web app. The repository includes architecture, database, deployment, and security documentation.
 
-</details>
-
-<details>
-<summary><b>▸ PayMatrix — Group Expense Settlement with AI Bill Scanning</b></summary>
-<br/>
+### ▸ PayMatrix — Group Expense Settlement with AI Bill Scanning
 
 A group expense-splitting app that uses a greedy debt-simplification algorithm and Gemini-powered receipt scanning to simplify the payments between group members.
 
-- **Stack** · React 19 · Firebase · Google Gemini (bill scanning)
-- **Scale** · Multi-user group expense graphs, resolved via greedy debt simplification
-- **Settlement approach** · Greedy matching of net debtors and creditors to simplify group balances
-- **Security** · Firebase-authenticated multi-user data isolation
-- **Impact** · Converts group expenses into a smaller set of suggested settlement payments
-- **Source** · No public project repository linked yet
+| Details |
+|---|
+| **Stack**<br/>React 19 · Firebase · Google Gemini (bill scanning) |
+| **Scale**<br/>Multi-user group expense graphs, resolved via greedy debt simplification |
+| **Settlement approach**<br/>Greedy matching of net debtors and creditors to simplify group balances |
+| **Security**<br/>Firebase-authenticated multi-user data isolation |
+| **Impact**<br/>Converts group expenses into a smaller set of suggested settlement payments |
+| **Source**<br/>No public project repository linked yet |
 
 Combines debt-graph simplification with receipt scanning to make shared expenses easier to record and settle.
 
 </details>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="more-builds"></a>
+<a name="more-builds"></a><a name="-side-campaigns--more-builds"></a>
 
-## 🗡️ SIDE CAMPAIGNS · More Builds
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/more-builds-light.svg">
+  <img src="assets/headings/more-builds.svg" alt="🗡️ SIDE CAMPAIGNS · More Builds" width="760"/>
+</picture>
+</h2>
+
+<table width="760" align="center">
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/NetPassport"><img src="assets/projects/netpassport.svg" alt="NetPassport dossier" width="100%"/></a></td>
+    <td width="50%" align="center"><a href="https://meetdevos.vercel.app/"><img src="assets/projects/meetos.svg" alt="MeetOS dossier" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/DISHANT4714Y/API_TRAFFIC_OPTIMIZER"><img src="assets/projects/api-traffic-optimizer.svg" alt="API Traffic Optimizer dossier" width="100%"/></a></td>
+    <td width="50%" align="center"><a href="https://github.com/DhirGoplani/Learn_Flex"><img src="assets/projects/learnflex.svg" alt="LearnFlex dossier" width="100%"/></a></td>
+  </tr>
+</table>
+
+<details>
+<summary>Full details</summary>
 
 | Project | Details |
 |---|---|
@@ -184,37 +243,55 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 | **API Traffic Optimizer** | Intelligent API Traffic Optimizer, a team project at IIIT Vadodara.<br/>**Stack** · Python · FastAPI · Redis<br/>[Source](https://github.com/DISHANT4714Y/API_TRAFFIC_OPTIMIZER) |
 | **LearnFlex** | Team DBMS project for online exam prep. My contribution was Practice Mode.<br/>**Stack** · PostgreSQL on Neon · 3NF/BCNF schema<br/>[Source](https://github.com/DhirGoplani/Learn_Flex) |
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+</details>
 
-<a name="tech-stack"></a><a name="-survival-kit"></a>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-## 🔩 THE ARSENAL · Tech Stack
+<a name="tech-stack"></a><a name="-survival-kit"></a><a name="-the-arsenal--tech-stack"></a>
+
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/tech-stack-light.svg">
+  <img src="assets/headings/tech-stack.svg" alt="🔩 THE ARSENAL · Tech Stack" width="760"/>
+</picture>
+</h2>
 
 <div align="center">
 
 **Languages**
 
-<img alt="Languages: C++, Python, Java, JavaScript, TypeScript, C, and Go" src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,c,go&theme=dark&perline=5" />
+<img alt="Languages: C++, Python, Java, JavaScript, TypeScript, C, and Go" src="assets/tech/languages.svg" width="760"/>
 
 **Frontend**
 
-<img alt="Frontend: React, Next.js, Tailwind CSS, Redux, Three.js, HTML, and CSS" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,threejs,html,css&theme=dark&perline=5" />
+<img alt="Frontend: React, Next.js, Tailwind CSS, Redux, Three.js, HTML, and CSS" src="assets/tech/frontend.svg" width="760"/>
 
 **Backend & Databases**
 
-<img alt="Backend and databases: Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite, Firebase, Prisma, and Redis" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,sqlite,firebase,prisma,redis&theme=dark&perline=5" />
+<img alt="Backend and databases: Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite, Firebase, Prisma, and Redis" src="assets/tech/backend.svg" width="760"/>
 
 **Cloud, DevOps & Tooling**
 
-<img alt="Tools: Docker, Vercel, GitHub Actions, Git, GitHub, VS Code, Figma, and Postman" src="https://skillicons.dev/icons?i=docker,vercel,githubactions,git,github,vscode,figma,postman&theme=dark&perline=5" />
+<img alt="Tools: Docker, Vercel, GitHub Actions, Git, GitHub, VS Code, Figma, and Postman" src="assets/tech/tools.svg" width="760"/>
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="ai--ml-engineering"></a><a name="-the-machine-core"></a>
+<a name="ai--ml-engineering"></a><a name="-the-machine-core"></a><a name="-latverian-sorcery--science--ai--ml"></a>
 
-## 🧪 LATVERIAN SORCERY × SCIENCE · AI / ML
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/ai--ml-engineering-light.svg">
+  <img src="assets/headings/ai--ml-engineering.svg" alt="🧪 LATVERIAN SORCERY × SCIENCE · AI / ML" width="760"/>
+</picture>
+</h2>
 
 | Domain | What I work on |
 |---|---|
@@ -228,11 +305,19 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 
 **Learning:** Generative AI with LangGraph and LangChain.
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="experience"></a><a name="-field-operations"></a>
+<a name="experience"></a><a name="-field-operations"></a><a name="-the-domain--experience"></a>
 
-## 👑 THE DOMAIN · Experience
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/experience-light.svg">
+  <img src="assets/headings/experience.svg" alt="👑 THE DOMAIN · Experience" width="760"/>
+</picture>
+</h2>
 
 ### Freelance Full-Stack Engineer — Independent Client Engagements
 `Ongoing`
@@ -249,11 +334,19 @@ Design and delivery of production web platforms for real clients across industri
 
 **Skills:** `Next.js` `React Three Fiber` `TypeScript` `Firebase` `Tailwind CSS` `Client Communication` `Production Deployment`
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="achievements"></a><a name="-survival-record"></a>
+<a name="achievements"></a><a name="-survival-record"></a><a name="-spoils-of-war--achievements"></a>
 
-## 🎖️ SPOILS OF WAR · Achievements
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/achievements-light.svg">
+  <img src="assets/headings/achievements.svg" alt="🎖️ SPOILS OF WAR · Achievements" width="760"/>
+</picture>
+</h2>
 
 | Recognition | Details |
 |---|---|
@@ -263,11 +356,20 @@ Design and delivery of production web platforms for real clients across industri
 | 📈 **Competitive Programming** | Active on [CodeChef](https://www.codechef.com/users/neat_otters_97) (rating: 1462) and LeetCode |
 | ⚙️ **Solo-Built Production Systems** | Architected and shipped multi-module systems (J.A.R.V.I.S, RepoGrade) independently, end to end |
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="certifications"></a><a name="-clearance-levels"></a>
+<a name="certifications"></a><a name="-clearance-levels"></a><a name="-decrees--certifications"></a>
 
-## 📜 DECREES · Certifications
+<details>
+<summary>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/certifications-light.svg">
+  <img src="assets/headings/certifications.svg" alt="📜 DECREES · Certifications" width="760"/>
+</picture>
+</summary>
 
 <div align="center">
 
@@ -285,11 +387,22 @@ Design and delivery of production web platforms for real clients across industri
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+</details>
 
-<a name="coding-profiles"></a><a name="-combat-logs"></a>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-## ⚙️ COMBAT LOGS · Coding Profiles
+<a name="coding-profiles"></a><a name="-combat-logs"></a><a name="-combat-logs--coding-profiles"></a>
+
+<details>
+<summary>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/coding-profiles-light.svg">
+  <img src="assets/headings/coding-profiles.svg" alt="⚙️ COMBAT LOGS · Coding Profiles" width="760"/>
+</picture>
+</summary>
 
 <div align="center">
 
@@ -304,11 +417,22 @@ Design and delivery of production web platforms for real clients across industri
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+</details>
 
-<a name="github-analytics"></a><a name="-telemetry"></a>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-## 📡 SURVEILLANCE · GitHub Analytics
+<a name="github-analytics"></a><a name="-telemetry"></a><a name="-surveillance--github-analytics"></a>
+
+<details>
+<summary>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/github-analytics-light.svg">
+  <img src="assets/headings/github-analytics.svg" alt="📡 SURVEILLANCE · GitHub Analytics" width="760"/>
+</picture>
+</summary>
 
 <div align="center">
 
@@ -318,11 +442,22 @@ Design and delivery of production web platforms for real clients across industri
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+</details>
 
-<a name="contribution-activity"></a><a name="-signal-trace"></a>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-## 🌧️ SIGNAL IN THE RAIN · Contribution Activity
+<a name="contribution-activity"></a><a name="-signal-trace"></a><a name="-signal-in-the-rain--contribution-activity"></a>
+
+<details>
+<summary>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/contribution-activity-light.svg">
+  <img src="assets/headings/contribution-activity.svg" alt="🌧️ SIGNAL IN THE RAIN · Contribution Activity" width="760"/>
+</picture>
+</summary>
 
 <div align="center">
 
@@ -330,12 +465,22 @@ Design and delivery of production web platforms for real clients across industri
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+</details>
+
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
 
-<a name="current-focus"></a><a name="-current-mission"></a>
+<a name="current-focus"></a><a name="-current-mission"></a><a name="-current-campaign--current-focus"></a>
 
-## 🔥 CURRENT CAMPAIGN · Current Focus
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/current-focus-light.svg">
+  <img src="assets/headings/current-focus.svg" alt="🔥 CURRENT CAMPAIGN · Current Focus" width="760"/>
+</picture>
+</h2>
 
 ```yaml
 Current_Status:
@@ -361,11 +506,19 @@ Current_Status:
     - "Systems & Backend Engineering"
 ```
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
-<a name="connect"></a><a name="-open-channel"></a>
+<a name="connect"></a><a name="-open-channel"></a><a name="-request-an-audience--connect"></a>
 
-## ✉️ REQUEST AN AUDIENCE · Connect
+<h2 align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/headings/connect-light.svg">
+  <img src="assets/headings/connect.svg" alt="✉️ REQUEST AN AUDIENCE · Connect" width="760"/>
+</picture>
+</h2>
 
 <div align="center">
 
@@ -379,13 +532,19 @@ Current_Status:
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="760" alt="Bronze and emerald section divider"/></div>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+</picture></div>
 
 <div align="center">
 
 *"The stack is mine to command. The product still has to ship."*
 
-<img alt="Rain over an emerald wave edged with bronze" src="assets/footer.svg" width="760"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer.svg" alt="Rain over an emerald wave edged with bronze" width="760"/>
+</picture>
 
 </div>
 

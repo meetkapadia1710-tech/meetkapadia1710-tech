@@ -28,11 +28,22 @@ jobs:
           python3 scripts/generate_doomsday_countdown.py
           python3 scripts/validate_profile_assets.py dist --asset doomsday-countdown.svg
 
-      - name: Upload validated countdown
+      - name: Refresh Last Signal
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: |
+          if python3 scripts/generate_last_signal.py "$PROFILE_OWNER"; then
+            python3 scripts/validate_profile_assets.py dist --asset last-signal.svg
+          else
+            echo "::warning::Last Signal refresh failed. Keeping the previous published card."
+          fi
+
+      - name: Upload validated daily cards
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: doomsday-countdown
-          path: dist/doomsday-countdown.svg
+          path: dist/*.svg
           if-no-files-found: error
           retention-days: 1
 
