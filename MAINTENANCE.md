@@ -19,6 +19,15 @@ The bunker palette uses near-black panels (`#0A0A0A`, `#111111`), ash text
 - `scripts/generate_activity_graph.py` sets the contribution graph palette for
   both publishing workflows.
 
+## Content refresh checklist
+
+- Open both portfolio links and confirm the header and Connect targets match.
+- Verify each source link against the GitHub API and link only public repositories.
+- Confirm Current Focus entries with the owner before removing or replacing them.
+- Check the live LeetCode solved count and CodeChef rating before updating the
+  README. Keep existing values when the live number cannot be verified.
+- Update the README review date after these checks.
+
 ## Local checks
 
 From the repository root, run:

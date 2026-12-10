@@ -16,7 +16,8 @@
 <img alt="📍 — Gujarat, India" src="https://img.shields.io/badge/📍-Gujarat%2C%20India-E11D1D?style=flat-square&labelColor=0A0A0A"/>
 
 <p>
-<a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="mailto:meetkapadia1710@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
@@ -70,7 +71,7 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 **Languages**
 
-<img alt="Languages: C++, Python, Java, JavaScript, TypeScript, and C" src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,c&theme=dark&perline=5" />
+<img alt="Languages: C++, Python, Java, JavaScript, TypeScript, C, and Go" src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,c,go&theme=dark&perline=5" />
 
 **Frontend**
 
@@ -99,24 +100,12 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 | **Voice AI** | Wake-word detection (openWakeWord + Silero VAD), Whisper/faster-whisper transcription, streaming TTS with barge-in |
 | **AI-Grounded Code Intelligence** | LLM-driven repository scoring & README generation grounded in real source code (Gemini-backed) |
 
+
+**Learning:** Generative AI with LangGraph and LangChain.
+
 ---
 
 ## 🏚️ FORTIFIED BUILDS
-
-<details>
-<summary><b>▸ Engram — Memory Platform for AI Agents</b></summary>
-
-A self-hostable memory layer that helps AI applications retain and retrieve context across sessions, with workspaces, a knowledge graph, and a web dashboard.
-
-| Aspect | Details |
-|---|---|
-| **Stack** | Python · FastAPI · Next.js 15 · React 19 · Supermemory Local · Docker Compose |
-| **Memory** | Semantic search, temporal context, entity relationships, and cited RAG context assembly |
-| **Platform** | Agent orchestration, event-driven workflows, plugins, and workspace management |
-| **Developer tools** | Python, TypeScript, and Go SDKs, plus a Python CLI |
-| **Repository** | [github.com/meetkapadia1710-tech/Engram](https://github.com/meetkapadia1710-tech/Engram) |
-
-</details>
 
 <details>
 <summary><b>▸ RepoGrade — AI-Powered GitHub Repository Intelligence Platform</b></summary>
@@ -153,6 +142,21 @@ A modular, offline-first, voice-controlled personal AI assistant built solo in P
 | **Source** | Not currently available through a public GitHub repository |
 
 Identified and resolved two real concurrency bugs during hardening — a speech-contention race without a global lock, and an auto-memory dedup race against stale snapshots — the kind of systems-level debugging that separates a demo from a product.
+
+</details>
+
+<details>
+<summary><b>▸ Engram — Memory Platform for AI Agents</b></summary>
+
+A self-hostable memory layer that helps AI applications retain and retrieve context across sessions, with workspaces, a knowledge graph, and a web dashboard.
+
+| Aspect | Details |
+|---|---|
+| **Stack** | Python · FastAPI · Next.js 15 · React 19 · Supermemory Local · Docker Compose |
+| **Memory** | Semantic search, temporal context, entity relationships, and cited RAG context assembly |
+| **Platform** | Agent orchestration, event-driven workflows, plugins, and workspace management |
+| **Developer tools** | Python, TypeScript, and Go SDKs, plus a Python CLI |
+| **Repository** | [github.com/meetkapadia1710-tech/Engram](https://github.com/meetkapadia1710-tech/Engram) |
 
 </details>
 
@@ -215,6 +219,17 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 
 ---
 
+## More Builds
+
+| Project | One-line description | Stack | Links |
+|---|---|---|---|
+| **NetPassport** | Network capability scanner that checks whether apps will work on the current network. In progress. | Python client · probe server · FastAPI · queue · PostgreSQL · React dashboard | [Source](https://github.com/meetkapadia1710-tech/NetPassport) |
+| **MeetOS** | macOS-style desktop portfolio in the browser. | Next.js 14 · TypeScript · Tailwind CSS · Zustand · Framer Motion | [Live](https://meetdevos.vercel.app/) |
+| **API Traffic Optimizer** | Intelligent API Traffic Optimizer, a team project at IIIT Vadodara. | Python · FastAPI · Redis | [Source](https://github.com/DISHANT4714Y/API_TRAFFIC_OPTIMIZER) |
+| **LearnFlex** | Team DBMS project for online exam prep. My contribution was Practice Mode. | PostgreSQL on Neon · 3NF/BCNF schema | [Source](https://github.com/DhirGoplani/Learn_Flex) |
+
+---
+
 ## 📡 FIELD OPERATIONS
 
 ### Freelance Full-Stack Engineer — Independent Client Engagements
@@ -223,9 +238,9 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 Design and delivery of production web platforms for real clients across industrial, real estate, and hospitality sectors — full ownership from architecture to deployment.
 
 **Scope of Work**
-- Built a Next.js corporate website for **[BD Buildcon LLP](https://github.com/meetkapadia1710-tech/BD_Buildcon)**, an industrial EPC contractor
+- Built a Next.js corporate website for **[BD Buildcon LLP](https://github.com/meetkapadia1710-tech/BD_Buildcon)**, an industrial EPC contractor ([live site](https://www.bdbuildcon.com/))
 - Built a cinematic Next.js + React Three Fiber + Lenis corporate site with 3D interaction
-- Engineered a premium real estate marketing site for **Solitaire Pallazzo** (Bharuch, Gujarat)
+- Engineered a premium real estate marketing site for **Solitaire Pallazzo** (Bharuch, Gujarat) for [Bhumi Developers](https://www.bhumidevelopers.co.in/)
 - Delivered a loyalty PWA and **[staff attendance calendar](https://github.com/meetkapadia1710-tech/Attendance-Manager)** for Mann Beauty Studio
 - Built a full Restaurant POS system (**Spice Garden**) with delivery-platform integrations
 - Produced complete technical documentation (READMEs, architecture notes) for every delivered system
@@ -239,8 +254,9 @@ Design and delivery of production web platforms for real clients across industri
 | Recognition | Details |
 |---|---|
 | 🏆 **HackBaroda Participant** | Built and demoed *Deal Intelligence Agent*, a persistent-memory AI sales assistant, under hackathon time constraints |
-| 💻 **500+ LeetCode Problems Solved** | Consistent algorithmic problem-solving practice across difficulty tiers |
-| 📈 **Competitive Programming** | Active on [CodeChef](https://www.codechef.com/users/neat_otters_97) and LeetCode |
+| **ISRO Bharatiya Antariksh Hackathon 2026** | Idea submission (participation certificate) |
+| 💻 **784 LeetCode Problems Solved** | Consistent algorithmic problem-solving practice across difficulty tiers |
+| 📈 **Competitive Programming** | Active on [CodeChef](https://www.codechef.com/users/neat_otters_97) (rating: 1462) and LeetCode |
 | ⚙️ **Solo-Built Production Systems** | Architected and shipped multi-module systems (J.A.R.V.I.S, RepoGrade) independently, end to end |
 
 ---
@@ -270,7 +286,7 @@ Design and delivery of production web platforms for real clients across industri
 <div align="center">
 
 <p>
-<a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 500+ Solved" src="https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFB000?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 784 Solved" src="https://img.shields.io/badge/LeetCode-784%20Solved-FFB000?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><img alt="GeeksforGeeks — Profile" src="https://img.shields.io/badge/GeeksforGeeks-Profile-7CFC00?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://www.codechef.com/users/neat_otters_97"><img alt="CodeChef — Competitive Programming" src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-E11D1D?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-FFB000?style=for-the-badge&labelColor=0A0A0A"/></a>
@@ -313,12 +329,16 @@ Current_Status:
   Learning:
     - "Advanced Probability and Statistics Modeling"
     - "Enterprise-Level Object-Oriented Programming (Java/C++)"
+    - "Go (systems & concurrency)"
+    - "Generative AI — LangGraph + LangChain"
   Building:
     - "Engram — persistent memory and context for AI agents"
     - "Money - Mint: Comprehensive Finance Tracker Ecosystem"
     - "Automated OCR-to-Database Extractor for JEE Questions"
     - "RepoGrade — AI-grounded GitHub Intelligence Platform"
     - "J.A.R.V.I.S — Offline-First Voice AI Assistant"
+    - "NetPassport — network capability scanner"
+    - "MeetOS portfolio"
   Exploring:
     - "Advanced Relational Algebra configurations in DBMS"
     - "Design and Analysis of Complex Sorting Algorithms"
@@ -338,7 +358,8 @@ Current_Status:
 <a href="mailto:meetkapadia1710@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
-<a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
 </p>
 
 </div>
@@ -360,3 +381,5 @@ See [maintenance instructions](MAINTENANCE.md) for local checks, card generation
 dependency updates, and troubleshooting.
 
 </details>
+
+_Last reviewed: 2026-12-10_
