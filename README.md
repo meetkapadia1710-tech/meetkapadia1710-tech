@@ -1,35 +1,37 @@
 <div align="center">
 
-<img alt="Meet Kapadia — Software Engineer, AI Systems, and Full Stack Product Engineering" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:5B21B6&height=280&section=header&text=Meet%20Kapadia&fontSize=70&fontColor=E9D5FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20Systems%20%7C%20Full%20Stack%20Product%20Engineering&descAlignY=58&descAlign=50" width="100%"/>
+<img alt="Meet Kapadia, last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering." src="assets/doomsday-header.svg" width="800"/>
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=Building+production-grade+AI+%2B+Full-Stack+systems;Distributed+Systems+%C2%B7+Concurrency+%C2%B7+Performance;Turning+ambitious+ideas+into+shipped+products;B.Tech+CSE+%40+IIIT+Vadodara" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FFB000&background=0A0A0A&center=true&vCenter=true&width=630&height=50&lines=Production-grade+AI+%2B+full-stack+builds;Distributed+systems+%C2%B7+concurrency+%C2%B7+performance;Shipping+ambitious+ideas+from+the+bunker" alt="Bunker terminal. Production-grade AI and full-stack builds. Distributed systems, concurrency, and performance. Shipping ambitious ideas from the bunker." />
 </a>
 
 <br/>
 
-<img alt="IIIT Vadodara — B.Tech CSE, 2024–2028" src="https://img.shields.io/badge/IIIT%20Vadodara-B.Tech%20CSE%20%2724--%2728-5B21B6?style=flat-square&labelColor=0F0C29"/>
-<img alt="📍 — Gujarat, India" src="https://img.shields.io/badge/📍-Gujarat%2C%20India-6D28D9?style=flat-square&labelColor=0F0C29"/>
+<img alt="Doomsday Clock near midnight. T-minus: ship it." src="assets/doomsday-clock.svg" width="310"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="mailto:meetkapadia1710@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1B4B"/></a>
+<img alt="IIIT Vadodara — B.Tech CSE, 2024–2028" src="https://img.shields.io/badge/IIIT%20Vadodara-B.Tech%20CSE%20%2724--%2728-FFB000?style=flat-square&labelColor=0A0A0A"/>
+<img alt="📍 — Gujarat, India" src="https://img.shields.io/badge/📍-Gujarat%2C%20India-E11D1D?style=flat-square&labelColor=0A0A0A"/>
 
-<br/><br/>
+<p>
+<a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="mailto:meetkapadia1710@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
+</p>
 
-<a href="https://hits.sh/github.com/meetkapadia1710-tech/"><img alt="Profile view counter" src="https://hits.sh/github.com/meetkapadia1710-tech.svg?style=flat-square&amp;label=Profile%20Views&amp;color=8b5cf6&amp;labelColor=1E1B4B&amp;extraCount=200"/></a>
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/meetkapadia1710-tech?style=flat-square&color=7c3aed&labelColor=1E1B4B&label=Followers"/>
-<img alt="GitHub stars" src="https://img.shields.io/github/stars/meetkapadia1710-tech?style=flat-square&color=6d28d9&labelColor=1E1B4B&label=Stars"/>
-
-<br/><br/>
+<p>
+<a href="https://hits.sh/github.com/meetkapadia1710-tech/"><img alt="Profile view counter" src="https://hits.sh/github.com/meetkapadia1710-tech.svg?style=flat-square&amp;label=Profile%20Views&amp;color=FFB000&amp;labelColor=0A0A0A&amp;extraCount=200"/></a>
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/meetkapadia1710-tech?style=flat-square&color=FFB000&labelColor=0A0A0A&label=Followers"/>
+<img alt="GitHub stars" src="https://img.shields.io/github/stars/meetkapadia1710-tech?style=flat-square&color=FFB000&labelColor=0A0A0A&label=Stars"/>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake tracing the GitHub contribution calendar" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
@@ -38,7 +40,7 @@
 
 ---
 
-## 🟣 About Me
+## ☢️ SURVIVOR PROFILE
 
 ```yaml
 name: "Meet Kapadia"
@@ -53,7 +55,7 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 <div align="center">
 
-### 🎯 Open To
+### 🚨 OPEN FOR DEPLOYMENT
 **Software Engineer Internships (SDE)** • **Full-Stack Engineering Roles**<br/>
 **AI/ML & Applied LLM Engineering** • **Systems & Backend Engineering**<br/>
 **Open Source Collaboration**
@@ -62,31 +64,31 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 ---
 
-## 🟣 Tech Stack
+## 🧰 SURVIVAL KIT
 
 <div align="center">
 
 **Languages**
 
-<img alt="Languages: C++, Python, Java, JavaScript, TypeScript, and C" src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,c" />
+<img alt="Languages: C++, Python, Java, JavaScript, TypeScript, and C" src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,c&theme=dark&perline=5" />
 
 **Frontend**
 
-<img alt="Frontend: React, Next.js, Tailwind CSS, Redux, Three.js, HTML, and CSS" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,threejs,html,css" />
+<img alt="Frontend: React, Next.js, Tailwind CSS, Redux, Three.js, HTML, and CSS" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,threejs,html,css&theme=dark&perline=5" />
 
 **Backend & Databases**
 
-<img alt="Backend and databases: Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite, Firebase, Prisma, and Redis" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,sqlite,firebase,prisma,redis" />
+<img alt="Backend and databases: Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite, Firebase, Prisma, and Redis" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,sqlite,firebase,prisma,redis&theme=dark&perline=5" />
 
 **Cloud, DevOps & Tooling**
 
-<img alt="Tools: Docker, Vercel, GitHub Actions, Git, GitHub, VS Code, Figma, and Postman" src="https://skillicons.dev/icons?i=docker,vercel,githubactions,git,github,vscode,figma,postman" />
+<img alt="Tools: Docker, Vercel, GitHub Actions, Git, GitHub, VS Code, Figma, and Postman" src="https://skillicons.dev/icons?i=docker,vercel,githubactions,git,github,vscode,figma,postman&theme=dark&perline=5" />
 
 </div>
 
 ---
 
-## 🟣 AI / ML Engineering
+## 🧠 THE MACHINE CORE
 
 | Domain | What I work on |
 |---|---|
@@ -99,10 +101,10 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 ---
 
-## 🟣 Featured Projects
+## 🏚️ FORTIFIED BUILDS
 
 <details>
-<summary><b>🔹 Engram — Memory Platform for AI Agents</b></summary>
+<summary><b>▸ Engram — Memory Platform for AI Agents</b></summary>
 
 A self-hostable memory layer that helps AI applications retain and retrieve context across sessions, with workspaces, a knowledge graph, and a web dashboard.
 
@@ -117,7 +119,7 @@ A self-hostable memory layer that helps AI applications retain and retrieve cont
 </details>
 
 <details>
-<summary><b>🔹 RepoGrade — AI-Powered GitHub Repository Intelligence Platform</b></summary>
+<summary><b>▸ RepoGrade — AI-Powered GitHub Repository Intelligence Platform</b></summary>
 
 
 A full monorepo platform that crawls GitHub repositories, scores them, and auto-generates or updates READMEs grounded in the actual codebase — built for repo owners, evaluators, recruiters, and organizations alike.
@@ -136,7 +138,7 @@ RepoGrade was engineered as a production monorepo from day one — shared types 
 </details>
 
 <details>
-<summary><b>🔹 J.A.R.V.I.S — Offline-First Voice AI Assistant</b></summary>
+<summary><b>▸ J.A.R.V.I.S — Offline-First Voice AI Assistant</b></summary>
 
 
 A modular, offline-first, voice-controlled personal AI assistant built solo in Python, with a live control-surface dashboard and a hardened concurrency model.
@@ -155,7 +157,7 @@ Identified and resolved two real concurrency bugs during hardening — a speech-
 </details>
 
 <details>
-<summary><b>🔹 DealAI — Persistent-Memory Sales Intelligence</b></summary>
+<summary><b>▸ DealAI — Persistent-Memory Sales Intelligence</b></summary>
 
 
 An AI sales assistant that remembers every interaction, tracks objections and stakeholder concerns, and generates strategic recommendations — built at HackBaroda.
@@ -174,7 +176,7 @@ Built around the mandatory Hindsight (vectorize-io) memory layer, using its thre
 </details>
 
 <details>
-<summary><b>🔹 PlayHub — Cross-Platform Turf Booking Application</b></summary>
+<summary><b>▸ PlayHub — Cross-Platform Turf Booking Application</b></summary>
 
 
 A mobile-first cricket and pickleball court-booking app for Android and the web, with real-time availability, Google sign-in, payments, and an admin dashboard.
@@ -193,7 +195,7 @@ Available as a Capacitor Android app and a progressive web app. The repository i
 </details>
 
 <details>
-<summary><b>🔹 PayMatrix — Group Expense Settlement with AI Bill Scanning</b></summary>
+<summary><b>▸ PayMatrix — Group Expense Settlement with AI Bill Scanning</b></summary>
 <br/>
 
 A group expense-splitting app that uses a greedy debt-simplification algorithm and Gemini-powered receipt scanning to simplify the payments between group members.
@@ -213,7 +215,7 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 
 ---
 
-## 🟣 Experience
+## 📡 FIELD OPERATIONS
 
 ### Freelance Full-Stack Engineer — Independent Client Engagements
 `Ongoing`
@@ -232,7 +234,7 @@ Design and delivery of production web platforms for real clients across industri
 
 ---
 
-## 🟣 Achievements
+## 🎖️ SURVIVAL RECORD
 
 | Recognition | Details |
 |---|---|
@@ -243,68 +245,68 @@ Design and delivery of production web platforms for real clients across industri
 
 ---
 
-## 🟣 Certifications
+## 📜 CLEARANCE LEVELS
 
 <div align="center">
 
 **Cloud & AI**
 
-<img alt="Oracle — OCI 2025 Generative AI Professional" src="https://img.shields.io/badge/Oracle-OCI%202025%20Generative%20AI%20Professional-F80000?style=flat-square&logo=oracle&logoColor=white&labelColor=1E1B4B"/>
+<img alt="Oracle — OCI 2025 Generative AI Professional" src="https://img.shields.io/badge/Oracle-OCI%202025%20Generative%20AI%20Professional-E11D1D?style=flat-square&logo=oracle&logoColor=white&labelColor=0A0A0A"/>
 
 **Full-Stack Web Development**
 
-<img alt="Apna College — Delta Full Stack (MERN)" src="https://img.shields.io/badge/Apna%20College-Delta%20Full%20Stack%20(MERN)-8B5CF6?style=flat-square&logoColor=white&labelColor=1E1B4B"/>
+<img alt="Apna College — Delta Full Stack (MERN)" src="https://img.shields.io/badge/Apna%20College-Delta%20Full%20Stack%20(MERN)-FFB000?style=flat-square&logoColor=white&labelColor=0A0A0A"/>
 
 **AI Workshops**
 
-<img alt="IIT Bombay — AI Workshop" src="https://img.shields.io/badge/IIT%20Bombay-AI%20Workshop-7C3AED?style=flat-square&logoColor=white&labelColor=1E1B4B"/>
+<img alt="IIT Bombay — AI Workshop" src="https://img.shields.io/badge/IIT%20Bombay-AI%20Workshop-FFB000?style=flat-square&logoColor=white&labelColor=0A0A0A"/>
 
 </div>
 
 ---
 
-## 🟣 Coding Profiles
+## ⚔️ COMBAT LOGS
 
 <div align="center">
 
-<a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 500+ Solved" src="https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><img alt="GeeksforGeeks — Profile" src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://www.codechef.com/users/neat_otters_97"><img alt="CodeChef — Competitive Programming" src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-8B5CF6?style=for-the-badge&labelColor=1E1B4B"/></a>
+<p>
+<a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 500+ Solved" src="https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFB000?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><img alt="GeeksforGeeks — Profile" src="https://img.shields.io/badge/GeeksforGeeks-Profile-7CFC00?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://www.codechef.com/users/neat_otters_97"><img alt="CodeChef — Competitive Programming" src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-E11D1D?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-FFB000?style=for-the-badge&labelColor=0A0A0A"/></a>
+</p>
 
-<br/><br/>
-
-<img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&font=Fira%20Code" width="48%"/>
+<img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&font=Fira%20Code&colors=0A0A0A,111111,9CA3AF,F3F4F6,FFB000,9CA3AF,C2410C,E11D1D" width="460"/>
 
 </div>
 
 ---
 
-## 🟣 GitHub Analytics
+## 📊 TELEMETRY
 
 <div align="center">
 
-<img alt="GitHub contribution streak statistics" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-streak-stats.svg" width="49%"/>
-<img alt="GitHub activity statistics" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-stats.svg" width="49%"/>
+<img alt="GitHub contribution streak statistics" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-streak-stats.svg" width="420"/>
+<img alt="GitHub activity statistics" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-stats.svg" width="420"/>
 
-<img alt="Most-used languages in public GitHub repositories" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-top-langs.svg" width="49%"/>
+<img alt="Most-used languages in public GitHub repositories" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-top-langs.svg" width="420"/>
 
 </div>
 
 ---
 
-## 🟣 Contribution Activity
+## 📈 SIGNAL TRACE
 
 <div align="center">
 
-<img alt="GitHub contribution activity over the last 31 days" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-activity-graph.svg" width="95%"/>
+<img alt="GitHub contribution activity over the last 31 days" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-activity-graph.svg" width="100%"/>
 
 </div>
 
 ---
 
 
-## 🟣 Current Focus
+## 🎯 CURRENT MISSION
 
 ```yaml
 Current_Status:
@@ -328,14 +330,16 @@ Current_Status:
 
 ---
 
-## 🟣 Connect
+## 📻 OPEN CHANNEL
 
 <div align="center">
 
-<a href="mailto:meetkapadia1710@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1B4B"/></a>
-<a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1E1B4B"/></a>
+<p>
+<a href="mailto:meetkapadia1710@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
+<a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+</p>
 
 </div>
 
@@ -343,9 +347,9 @@ Current_Status:
 
 <div align="center">
 
-*"Engineering is the art of turning ambition into something that compiles, scales, and ships."*
+*"Even in the fallout, engineering turns ambition into systems that compile, scale, and ship."*
 
-<img alt="Purple wave footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,50:302B63,100:0F0C29&height=150&section=footer" width="100%"/>
+<img alt="End of transmission" src="assets/doomsday-footer.svg" width="800"/>
 
 </div>
 

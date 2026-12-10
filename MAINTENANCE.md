@@ -4,6 +4,21 @@ The README is the public profile. The Python validator and GitHub Actions workfl
 maintain the six SVGs served from the `output` branch. Python 3.9 or newer is
 required; the validator and tests use only the standard library.
 
+## Theme
+
+The bunker palette uses near-black panels (`#0A0A0A`, `#111111`), ash text
+(`#9CA3AF`), warning amber (`#FFB000`), alert red (`#E11D1D`), rust orange
+(`#C2410C`), and a small radiation-green accent (`#7CFC00`).
+
+- `README.md` sets the typing, badge, and LeetCode colors and selects dark skill
+  icons. The header, footer, and illustrative clock have their own backgrounds
+  and palette in `assets/doomsday-*.svg`.
+- `.github/workflows/snake.yml` sets the stats, languages, streak, and snake
+  colors. Platane only supports a background parameter for GIFs, so
+  `scripts/set_snake_background.py` adds a dark panel to both snake SVGs.
+- `scripts/generate_activity_graph.py` sets the contribution graph palette for
+  both publishing workflows.
+
 ## Local checks
 
 From the repository root, run:
