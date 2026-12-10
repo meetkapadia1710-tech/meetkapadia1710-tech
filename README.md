@@ -15,20 +15,18 @@
 <img alt="IIIT Vadodara — B.Tech CSE, 2024–2028" src="https://img.shields.io/badge/IIIT%20Vadodara-B.Tech%20CSE%20%2724--%2728-FFB000?style=flat-square&labelColor=0A0A0A"/>
 <img alt="📍 — Gujarat, India" src="https://img.shields.io/badge/📍-Gujarat%2C%20India-E11D1D?style=flat-square&labelColor=0A0A0A"/>
 
-<br/><br/>
-
+<p>
 <a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="mailto:meetkapadia1710@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
+</p>
 
-<br/><br/>
-
+<p>
 <a href="https://hits.sh/github.com/meetkapadia1710-tech/"><img alt="Profile view counter" src="https://hits.sh/github.com/meetkapadia1710-tech.svg?style=flat-square&amp;label=Profile%20Views&amp;color=FFB000&amp;labelColor=0A0A0A&amp;extraCount=200"/></a>
 <img alt="GitHub followers" src="https://img.shields.io/github/followers/meetkapadia1710-tech?style=flat-square&color=FFB000&labelColor=0A0A0A&label=Followers"/>
 <img alt="GitHub stars" src="https://img.shields.io/github/stars/meetkapadia1710-tech?style=flat-square&color=FFB000&labelColor=0A0A0A&label=Stars"/>
-
-<br/><br/>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake-dark.svg">
@@ -271,12 +269,12 @@ Design and delivery of production web platforms for real clients across industri
 
 <div align="center">
 
+<p>
 <a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 500+ Solved" src="https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFB000?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><img alt="GeeksforGeeks — Profile" src="https://img.shields.io/badge/GeeksforGeeks-Profile-7CFC00?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://www.codechef.com/users/neat_otters_97"><img alt="CodeChef — Competitive Programming" src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-E11D1D?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-FFB000?style=for-the-badge&labelColor=0A0A0A"/></a>
-
-<br/><br/>
+</p>
 
 <img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&font=Fira%20Code&colors=0A0A0A,111111,9CA3AF,F3F4F6,FFB000,9CA3AF,C2410C,E11D1D" width="460"/>
 
@@ -336,10 +334,12 @@ Current_Status:
 
 <div align="center">
 
+<p>
 <a href="mailto:meetkapadia1710@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-E11D1D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E11D1D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-FFB000?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/></a>
 <a href="https://miniresumemeet.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A0A"/></a>
+</p>
 
 </div>
 
