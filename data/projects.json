@@ -1,0 +1,186 @@
+{
+  "featured": [
+    {
+      "slug": "repograde",
+      "name": "RepoGrade — AI-Powered GitHub Repository Intelligence Platform",
+      "description": "A full monorepo platform that crawls GitHub repositories, scores them, and auto-generates or updates READMEs grounded in the actual codebase — built for repo owners, evaluators, recruiters, and organizations alike.",
+      "stack": [
+        "Turborepo",
+        "Next.js",
+        "Plasmo Browser Extension",
+        "GitHub Action",
+        "Drizzle ORM",
+        "PostgreSQL",
+        "Octokit GraphQL",
+        "Inngest",
+        "Upstash Redis",
+        "Auth.js",
+        "Google Gemini API"
+      ],
+      "status": "SHIPPED",
+      "link": null,
+      "source_note": "Not currently available through a public GitHub repository"
+    },
+    {
+      "slug": "jarvis",
+      "name": "J.A.R.V.I.S — Offline-First Voice AI Assistant",
+      "description": "A modular, offline-first, voice-controlled personal AI assistant built solo in Python, with a live control-surface dashboard and a hardened concurrency model.",
+      "stack": [
+        "Python",
+        "FastAPI + WebSocket",
+        "Groq / Ollama / OpenAI / Gemini (swappable brain)",
+        "Whisper / faster-whisper",
+        "Kokoro / Piper / Edge TTS"
+      ],
+      "status": "SHIPPED",
+      "link": null,
+      "source_note": "Not currently available through a public GitHub repository"
+    },
+    {
+      "slug": "engram",
+      "name": "Engram — Memory Platform for AI Agents",
+      "description": "A self-hostable memory layer that helps AI applications retain and retrieve context across sessions, with workspaces, a knowledge graph, and a web dashboard.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Next.js 15",
+        "React 19",
+        "Supermemory Local",
+        "Docker Compose"
+      ],
+      "status": null,
+      "link": {
+        "label": "github.com/meetkapadia1710-tech/Engram",
+        "url": "https://github.com/meetkapadia1710-tech/Engram"
+      },
+      "source_note": null
+    },
+    {
+      "slug": "dealai",
+      "name": "DealAI — Persistent-Memory Sales Intelligence",
+      "description": "An AI sales assistant that remembers every interaction, tracks objections and stakeholder concerns, and generates strategic recommendations — built at HackBaroda.",
+      "stack": [
+        "React 18",
+        "TypeScript",
+        "Zustand",
+        "Node.js/Express",
+        "Prisma + SQLite",
+        "Groq",
+        "Hindsight",
+        "Clerk"
+      ],
+      "status": null,
+      "link": {
+        "label": "github.com/meetkapadia1710-tech/deal-intelligence-agent",
+        "url": "https://github.com/meetkapadia1710-tech/deal-intelligence-agent"
+      },
+      "source_note": null
+    },
+    {
+      "slug": "playhub",
+      "name": "PlayHub — Cross-Platform Turf Booking Application",
+      "description": "A mobile-first cricket and pickleball court-booking app for Android and the web, with real-time availability, Google sign-in, payments, and an admin dashboard.",
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "React Router",
+        "Capacitor 8",
+        "Firebase",
+        "Razorpay",
+        "Google Wallet",
+        "Leaflet",
+        "Vite",
+        "Vitest"
+      ],
+      "status": null,
+      "link": {
+        "label": "github.com/meetkapadia1710-tech/PickleRage_Booking",
+        "url": "https://github.com/meetkapadia1710-tech/PickleRage_Booking"
+      },
+      "source_note": null
+    },
+    {
+      "slug": "paymatrix",
+      "name": "PayMatrix — Group Expense Settlement with AI Bill Scanning",
+      "description": "A group expense-splitting app that uses a greedy debt-simplification algorithm and Gemini-powered receipt scanning to simplify the payments between group members.",
+      "stack": [
+        "React 19",
+        "Firebase",
+        "Google Gemini (bill scanning)"
+      ],
+      "status": null,
+      "link": null,
+      "source_note": "No public project repository linked yet"
+    }
+  ],
+  "more_builds": [
+    {
+      "slug": "netpassport",
+      "name": "NetPassport",
+      "description": "Network capability scanner that checks whether apps will work on the current network. In progress.",
+      "stack": [
+        "Python client",
+        "probe server",
+        "FastAPI",
+        "queue",
+        "PostgreSQL",
+        "React dashboard"
+      ],
+      "status": "IN PROGRESS",
+      "link": {
+        "label": "Source",
+        "url": "https://github.com/meetkapadia1710-tech/NetPassport"
+      },
+      "source_note": null
+    },
+    {
+      "slug": "meetos",
+      "name": "MeetOS",
+      "description": "macOS-style desktop portfolio in the browser.",
+      "stack": [
+        "Next.js 14",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "Framer Motion"
+      ],
+      "status": null,
+      "link": {
+        "label": "Live",
+        "url": "https://meetdevos.vercel.app/"
+      },
+      "source_note": null
+    },
+    {
+      "slug": "api-traffic-optimizer",
+      "name": "API Traffic Optimizer",
+      "description": "Intelligent API Traffic Optimizer, a team project at IIIT Vadodara.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Redis"
+      ],
+      "status": null,
+      "link": {
+        "label": "Source",
+        "url": "https://github.com/DISHANT4714Y/API_TRAFFIC_OPTIMIZER"
+      },
+      "source_note": null
+    },
+    {
+      "slug": "learnflex",
+      "name": "LearnFlex",
+      "description": "Team DBMS project for online exam prep. My contribution was Practice Mode.",
+      "stack": [
+        "PostgreSQL on Neon",
+        "3NF/BCNF schema"
+      ],
+      "status": null,
+      "link": {
+        "label": "Source",
+        "url": "https://github.com/DhirGoplani/Learn_Flex"
+      },
+      "source_note": null
+    }
+  ]
+}

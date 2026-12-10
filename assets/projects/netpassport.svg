@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="325" viewBox="0 0 360 325" role="img" aria-labelledby="title description">
+  <title id="title">NetPassport</title>
+  <desc id="description">Network capability scanner that checks whether apps will work on the current network. In progress. · IN PROGRESS · Python client · probe server · FastAPI · queue · PostgreSQL · React dashboard · Source</desc>
+  <rect width="360" height="325" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="311" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 294v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">NetPassport</text>
+    <text x="22" y="79" fill="#D7E3DC" font-size="17">Network capability scanner that</text>
+    <text x="22" y="100" fill="#D7E3DC" font-size="17">checks whether apps will work</text>
+    <text x="22" y="121" fill="#D7E3DC" font-size="17">on the current network. In</text>
+    <text x="22" y="142" fill="#D7E3DC" font-size="17">progress.</text>
+    <rect x="22" y="153" width="128" height="22" rx="4" fill="#14532D"/>
+    <text x="31" y="169" fill="#D7E3DC" font-size="15" font-weight="700">IN PROGRESS</text>
+    <rect x="22" y="200" width="131" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="215" fill="#D7E3DC" font-size="14">Python client</text>
+    <rect x="159" y="200" width="122" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="166" y="215" fill="#D7E3DC" font-size="14">probe server</text>
+    <rect x="22" y="227" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="242" fill="#D7E3DC" font-size="14">FastAPI</text>
+    <rect x="105" y="227" width="59" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="112" y="242" fill="#D7E3DC" font-size="14">queue</text>
+    <rect x="170" y="227" width="104" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="177" y="242" fill="#D7E3DC" font-size="14">PostgreSQL</text>
+    <rect x="22" y="254" width="149" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="269" fill="#D7E3DC" font-size="14">React dashboard</text>
+    <text x="22" y="298" fill="#B08D57" font-size="14">Source</text>
+  </g>
+</svg>

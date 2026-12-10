@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="325" viewBox="0 0 360 325" role="img" aria-labelledby="title description">
+  <title id="title">MeetOS</title>
+  <desc id="description">macOS-style desktop portfolio in the browser. · Next.js 14 · TypeScript · Tailwind CSS · Zustand · Framer Motion · Live</desc>
+  <rect width="360" height="325" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="311" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 294v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">MeetOS</text>
+    <text x="22" y="79" fill="#D7E3DC" font-size="17">macOS-style desktop portfolio</text>
+    <text x="22" y="100" fill="#D7E3DC" font-size="17">in the browser.</text>
+    <rect x="22" y="129" width="104" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="144" fill="#D7E3DC" font-size="14">Next.js 14</text>
+    <rect x="132" y="129" width="104" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="139" y="144" fill="#D7E3DC" font-size="14">TypeScript</text>
+    <rect x="22" y="156" width="122" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="171" fill="#D7E3DC" font-size="14">Tailwind CSS</text>
+    <rect x="150" y="156" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="157" y="171" fill="#D7E3DC" font-size="14">Zustand</text>
+    <rect x="22" y="183" width="131" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="198" fill="#D7E3DC" font-size="14">Framer Motion</text>
+    <text x="22" y="227" fill="#B08D57" font-size="14">Live</text>
+  </g>
+</svg>

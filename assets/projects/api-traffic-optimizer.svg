@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="325" viewBox="0 0 360 325" role="img" aria-labelledby="title description">
+  <title id="title">API Traffic Optimizer</title>
+  <desc id="description">Intelligent API Traffic Optimizer, a team project at IIIT Vadodara. · Python · FastAPI · Redis · Source</desc>
+  <rect width="360" height="325" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="311" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 294v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">API Traffic</text>
+    <text x="22" y="79" fill="#D7E3DC" font-size="28" font-weight="700">Optimizer</text>
+    <text x="22" y="110" fill="#D7E3DC" font-size="17">Intelligent API Traffic</text>
+    <text x="22" y="131" fill="#D7E3DC" font-size="17">Optimizer, a team project at</text>
+    <text x="22" y="152" fill="#D7E3DC" font-size="17">IIIT Vadodara.</text>
+    <rect x="22" y="181" width="68" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="196" fill="#D7E3DC" font-size="14">Python</text>
+    <rect x="96" y="181" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="103" y="196" fill="#D7E3DC" font-size="14">FastAPI</text>
+    <rect x="179" y="181" width="59" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="186" y="196" fill="#D7E3DC" font-size="14">Redis</text>
+    <text x="22" y="225" fill="#B08D57" font-size="14">Source</text>
+  </g>
+</svg>

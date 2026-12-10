@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="286" viewBox="0 0 760 286" role="img" aria-labelledby="title description">
+  <title id="title">About Meet Kapadia</title>
+  <desc id="description">Name: Meet Kapadia. Role: Software Engineer · AI/ML Engineer · Full-Stack Product Builder. Education: B.Tech CSE, IIIT Vadodara (2024 – 2028). Location: Gujarat, India. Open To: Software Engineer Internships (SDE) • Full-Stack Engineering Roles • AI/ML &amp; Applied LLM Engineering • Systems &amp; Backend Engineering • Open Source Collaboration</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .boot-line { animation: type .65s steps(44, end) both; }
+    }
+    @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  </style>
+  <rect width="760" height="286" rx="9" fill="#070B09"/>
+  <rect x="6" y="6" width="748" height="274" rx="6" fill="#0B120E" stroke="#B08D57"/>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="19" fill="#5CFFA0">
+    <text class="boot-line" style="animation-delay:0.00s" x="26" y="39"><tspan x="26" dy="0">Name › Meet Kapadia</tspan></text> <text class="boot-line" style="animation-delay:0.33s" x="26" y="74"><tspan x="26" dy="0">Role › Software Engineer · AI/ML Engineer · Full-Stack</tspan><tspan x="26" dy="24">Product Builder</tspan></text> <text class="boot-line" style="animation-delay:0.66s" x="26" y="133"><tspan x="26" dy="0">Education › B.Tech CSE, IIIT Vadodara (2024 – 2028)</tspan></text> <text class="boot-line" style="animation-delay:0.99s" x="26" y="168"><tspan x="26" dy="0">Location › Gujarat, India</tspan></text> <text class="boot-line" style="animation-delay:1.32s" x="26" y="203"><tspan x="26" dy="0">Open To › Software Engineer Internships (SDE) • Full-Stack</tspan><tspan x="26" dy="24">Engineering Roles • AI/ML &amp; Applied LLM Engineering •</tspan><tspan x="26" dy="24">Systems &amp; Backend Engineering • Open Source Collaboration</tspan></text>
+  </g>
+</svg>

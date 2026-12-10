@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="78" viewBox="0 0 820 78" role="img" aria-labelledby="title description">
+  <title id="title">Rain over an emerald wave edged with bronze</title>
+  <desc id="description">Diagonal rain crosses a low emerald wave with a thin bronze edge.</desc>
+  <defs>
+    <linearGradient id="green" x2="100%" y2="100%">
+      <stop stop-color="#14532D"/>
+      <stop offset=".64" stop-color="#0E3B20"/>
+      <stop offset="1" stop-color="#0B120E"/>
+    </linearGradient>
+    <pattern id="rain" width="84" height="48" patternUnits="userSpaceOnUse">
+      <path d="M12 6L3 23m45-5L34 44M77 0L65 24" fill="none" stroke="#8FA39A" stroke-width=".75"/>
+    </pattern>
+    <clipPath id="frame"><rect width="820" height="78" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .rain { animation: fall 11s linear infinite; }
+    @keyframes fall { to { transform: translate(-84px, 48px); } }
+    @media (prefers-reduced-motion: reduce) { .rain { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="820" height="78" fill="#EEF2EE"/>
+    <path d="M0 39C159 64 237 10 409 24S677 58 820 30V78H0Z" fill="url(#green)"/>
+    <rect class="rain" y="-48" width="904" height="126" fill="url(#rain)" opacity=".18"/>
+    <path d="M0 39C159 64 237 10 409 24S677 58 820 30" fill="none" stroke="#8A6A35" stroke-width="1.3"/>
+  </g>
+</svg>

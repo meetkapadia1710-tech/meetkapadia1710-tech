@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="552" viewBox="0 0 360 552" role="img" aria-labelledby="title description">
+  <title id="title">J.A.R.V.I.S — Offline-First Voice AI Assistant</title>
+  <desc id="description">A modular, offline-first, voice-controlled personal AI assistant built solo in Python, with a live control-surface dashboard and a hardened concurrency model. · SHIPPED · Python · FastAPI + WebSocket · Groq / Ollama / OpenAI / Gemini (swappable brain) · Whisper / faster-whisper · Kokoro / Piper / Edge TTS · Not currently available through a public GitHub repository</desc>
+  <rect width="360" height="552" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="538" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 521v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">J.A.R.V.I.S</text>
+    <text x="22" y="79" fill="#2FBF71" font-size="19" font-weight="700">Offline-First Voice AI</text>
+    <text x="22" y="101" fill="#2FBF71" font-size="19" font-weight="700">Assistant</text>
+    <text x="22" y="123" fill="#D7E3DC" font-size="17">A modular, offline-first,</text>
+    <text x="22" y="144" fill="#D7E3DC" font-size="17">voice-controlled personal AI</text>
+    <text x="22" y="165" fill="#D7E3DC" font-size="17">assistant built solo in Python,</text>
+    <text x="22" y="186" fill="#D7E3DC" font-size="17">with a live control-surface</text>
+    <text x="22" y="207" fill="#D7E3DC" font-size="17">dashboard and a hardened</text>
+    <text x="22" y="228" fill="#D7E3DC" font-size="17">concurrency model.</text>
+    <rect x="22" y="239" width="88" height="22" rx="4" fill="#14532D"/>
+    <text x="31" y="255" fill="#D7E3DC" font-size="15" font-weight="700">SHIPPED</text>
+    <rect x="22" y="286" width="68" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="301" fill="#D7E3DC" font-size="14">Python</text>
+    <rect x="96" y="286" width="185" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="103" y="301" fill="#D7E3DC" font-size="14">FastAPI + WebSocket</text>
+    <rect x="22" y="313" width="293" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="328" fill="#D7E3DC" font-size="14">Groq / Ollama / OpenAI / Gemini</text>
+    <rect x="22" y="340" width="167" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="355" fill="#D7E3DC" font-size="14">(swappable brain)</text>
+    <rect x="22" y="367" width="230" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="382" fill="#D7E3DC" font-size="14">Whisper / faster-whisper</text>
+    <rect x="22" y="394" width="239" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="409" fill="#D7E3DC" font-size="14">Kokoro / Piper / Edge TTS</text>
+    <text x="22" y="438" fill="#B08D57" font-size="14">Not currently available through a</text>
+    <text x="22" y="456" fill="#B08D57" font-size="14">public GitHub repository</text>
+  </g>
+</svg>

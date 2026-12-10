@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="552" viewBox="0 0 360 552" role="img" aria-labelledby="title description">
+  <title id="title">RepoGrade — AI-Powered GitHub Repository Intelligence Platform</title>
+  <desc id="description">A full monorepo platform that crawls GitHub repositories, scores them, and auto-generates or updates READMEs grounded in the actual codebase — built for repo owners, evaluators, recruiters, and organizations alike. · SHIPPED · Turborepo · Next.js · Plasmo Browser Extension · GitHub Action · Drizzle ORM · PostgreSQL · Octokit GraphQL · Inngest · Upstash Redis · Auth.js · Google Gemini API · Not currently available through a public GitHub repository</desc>
+  <rect width="360" height="552" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="538" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 521v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">RepoGrade</text>
+    <text x="22" y="79" fill="#2FBF71" font-size="19" font-weight="700">AI-Powered GitHub Repository</text>
+    <text x="22" y="101" fill="#2FBF71" font-size="19" font-weight="700">Intelligence Platform</text>
+    <text x="22" y="123" fill="#D7E3DC" font-size="17">A full monorepo platform that</text>
+    <text x="22" y="144" fill="#D7E3DC" font-size="17">crawls GitHub repositories,</text>
+    <text x="22" y="165" fill="#D7E3DC" font-size="17">scores them, and auto-generates</text>
+    <text x="22" y="186" fill="#D7E3DC" font-size="17">or updates READMEs grounded in</text>
+    <text x="22" y="207" fill="#D7E3DC" font-size="17">the actual codebase — built for</text>
+    <text x="22" y="228" fill="#D7E3DC" font-size="17">repo owners, evaluators,</text>
+    <text x="22" y="249" fill="#D7E3DC" font-size="17">recruiters, and organizations</text>
+    <text x="22" y="270" fill="#D7E3DC" font-size="17">alike.</text>
+    <rect x="22" y="281" width="88" height="22" rx="4" fill="#14532D"/>
+    <text x="31" y="297" fill="#D7E3DC" font-size="15" font-weight="700">SHIPPED</text>
+    <rect x="22" y="328" width="95" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="343" fill="#D7E3DC" font-size="14">Turborepo</text>
+    <rect x="123" y="328" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="130" y="343" fill="#D7E3DC" font-size="14">Next.js</text>
+    <rect x="22" y="355" width="230" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="370" fill="#D7E3DC" font-size="14">Plasmo Browser Extension</text>
+    <rect x="22" y="382" width="131" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="397" fill="#D7E3DC" font-size="14">GitHub Action</text>
+    <rect x="159" y="382" width="113" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="166" y="397" fill="#D7E3DC" font-size="14">Drizzle ORM</text>
+    <rect x="22" y="409" width="104" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="424" fill="#D7E3DC" font-size="14">PostgreSQL</text>
+    <rect x="132" y="409" width="149" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="139" y="424" fill="#D7E3DC" font-size="14">Octokit GraphQL</text>
+    <rect x="22" y="436" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="451" fill="#D7E3DC" font-size="14">Inngest</text>
+    <rect x="105" y="436" width="131" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="112" y="451" fill="#D7E3DC" font-size="14">Upstash Redis</text>
+    <rect x="242" y="436" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="249" y="451" fill="#D7E3DC" font-size="14">Auth.js</text>
+    <rect x="22" y="463" width="167" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="478" fill="#D7E3DC" font-size="14">Google Gemini API</text>
+    <text x="22" y="507" fill="#B08D57" font-size="14">Not currently available through a</text>
+    <text x="22" y="525" fill="#B08D57" font-size="14">public GitHub repository</text>
+  </g>
+</svg>

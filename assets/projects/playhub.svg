@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="552" viewBox="0 0 360 552" role="img" aria-labelledby="title description">
+  <title id="title">PlayHub — Cross-Platform Turf Booking Application</title>
+  <desc id="description">A mobile-first cricket and pickleball court-booking app for Android and the web, with real-time availability, Google sign-in, payments, and an admin dashboard. · React 19 · TypeScript · React Router · Capacitor 8 · Firebase · Razorpay · Google Wallet · Leaflet · Vite · Vitest · github.com/meetkapadia1710-tech/PickleRage_Booking</desc>
+  <rect width="360" height="552" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="538" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 521v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">PlayHub</text>
+    <text x="22" y="79" fill="#2FBF71" font-size="19" font-weight="700">Cross-Platform Turf Booking</text>
+    <text x="22" y="101" fill="#2FBF71" font-size="19" font-weight="700">Application</text>
+    <text x="22" y="123" fill="#D7E3DC" font-size="17">A mobile-first cricket and</text>
+    <text x="22" y="144" fill="#D7E3DC" font-size="17">pickleball court-booking app</text>
+    <text x="22" y="165" fill="#D7E3DC" font-size="17">for Android and the web, with</text>
+    <text x="22" y="186" fill="#D7E3DC" font-size="17">real-time availability, Google</text>
+    <text x="22" y="207" fill="#D7E3DC" font-size="17">sign-in, payments, and an admin</text>
+    <text x="22" y="228" fill="#D7E3DC" font-size="17">dashboard.</text>
+    <rect x="22" y="257" width="86" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="272" fill="#D7E3DC" font-size="14">React 19</text>
+    <rect x="114" y="257" width="104" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="121" y="272" fill="#D7E3DC" font-size="14">TypeScript</text>
+    <rect x="22" y="284" width="122" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="299" fill="#D7E3DC" font-size="14">React Router</text>
+    <rect x="150" y="284" width="113" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="157" y="299" fill="#D7E3DC" font-size="14">Capacitor 8</text>
+    <rect x="22" y="311" width="86" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="326" fill="#D7E3DC" font-size="14">Firebase</text>
+    <rect x="114" y="311" width="86" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="121" y="326" fill="#D7E3DC" font-size="14">Razorpay</text>
+    <rect x="206" y="311" width="131" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="213" y="326" fill="#D7E3DC" font-size="14">Google Wallet</text>
+    <rect x="22" y="338" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="353" fill="#D7E3DC" font-size="14">Leaflet</text>
+    <rect x="105" y="338" width="50" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="112" y="353" fill="#D7E3DC" font-size="14">Vite</text>
+    <rect x="161" y="338" width="68" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="168" y="353" fill="#D7E3DC" font-size="14">Vitest</text>
+    <text x="22" y="382" fill="#B08D57" font-size="14">github.com/meetkapadia1710-tech/Pic</text>
+    <text x="22" y="400" fill="#B08D57" font-size="14">kleRage_Booking</text>
+  </g>
+</svg>

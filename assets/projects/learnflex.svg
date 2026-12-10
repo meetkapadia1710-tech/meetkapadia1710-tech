@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="325" viewBox="0 0 360 325" role="img" aria-labelledby="title description">
+  <title id="title">LearnFlex</title>
+  <desc id="description">Team DBMS project for online exam prep. My contribution was Practice Mode. · PostgreSQL on Neon · 3NF/BCNF schema · Source</desc>
+  <rect width="360" height="325" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="311" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 294v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">LearnFlex</text>
+    <text x="22" y="79" fill="#D7E3DC" font-size="17">Team DBMS project for online</text>
+    <text x="22" y="100" fill="#D7E3DC" font-size="17">exam prep. My contribution was</text>
+    <text x="22" y="121" fill="#D7E3DC" font-size="17">Practice Mode.</text>
+    <rect x="22" y="150" width="176" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="165" fill="#D7E3DC" font-size="14">PostgreSQL on Neon</text>
+    <rect x="22" y="177" width="149" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="192" fill="#D7E3DC" font-size="14">3NF/BCNF schema</text>
+    <text x="22" y="221" fill="#B08D57" font-size="14">Source</text>
+  </g>
+</svg>

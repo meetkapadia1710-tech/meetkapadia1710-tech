@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="112" viewBox="0 0 820 112" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="112" viewBox="0 0 820 112" role="img" aria-labelledby="title description">
   <title id="title">Building production-grade AI + full-stack systems. Distributed systems · concurrency · performance. Rule the stack. Ship the product.</title>
+  <desc id="description">Three centered lines of emerald terminal text.</desc>
   <defs>
     <clipPath id="line-1"><rect class="reveal" width="820" height="38"/></clipPath>
     <clipPath id="line-2"><rect class="reveal second" y="38" width="820" height="34"/></clipPath>

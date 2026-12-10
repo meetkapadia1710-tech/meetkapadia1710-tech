@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="552" viewBox="0 0 360 552" role="img" aria-labelledby="title description">
+  <title id="title">DealAI — Persistent-Memory Sales Intelligence</title>
+  <desc id="description">An AI sales assistant that remembers every interaction, tracks objections and stakeholder concerns, and generates strategic recommendations — built at HackBaroda. · React 18 · TypeScript · Zustand · Node.js/Express · Prisma + SQLite · Groq · Hindsight · Clerk · github.com/meetkapadia1710-tech/deal-intelligence-agent</desc>
+  <rect width="360" height="552" rx="11" fill="#070B09"/>
+  <rect x="7" y="7" width="346" height="538" rx="7" fill="#0B120E" stroke="#8FA39A" stroke-width="2"/>
+  <path d="M17 31V17h54m218 0h54v14M17 521v14h54m218 0h54v-14" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="22" y="48" fill="#D7E3DC" font-size="28" font-weight="700">DealAI</text>
+    <text x="22" y="79" fill="#2FBF71" font-size="19" font-weight="700">Persistent-Memory Sales</text>
+    <text x="22" y="101" fill="#2FBF71" font-size="19" font-weight="700">Intelligence</text>
+    <text x="22" y="123" fill="#D7E3DC" font-size="17">An AI sales assistant that</text>
+    <text x="22" y="144" fill="#D7E3DC" font-size="17">remembers every interaction,</text>
+    <text x="22" y="165" fill="#D7E3DC" font-size="17">tracks objections and</text>
+    <text x="22" y="186" fill="#D7E3DC" font-size="17">stakeholder concerns, and</text>
+    <text x="22" y="207" fill="#D7E3DC" font-size="17">generates strategic</text>
+    <text x="22" y="228" fill="#D7E3DC" font-size="17">recommendations — built at</text>
+    <text x="22" y="249" fill="#D7E3DC" font-size="17">HackBaroda.</text>
+    <rect x="22" y="278" width="86" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="293" fill="#D7E3DC" font-size="14">React 18</text>
+    <rect x="114" y="278" width="104" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="121" y="293" fill="#D7E3DC" font-size="14">TypeScript</text>
+    <rect x="224" y="278" width="77" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="231" y="293" fill="#D7E3DC" font-size="14">Zustand</text>
+    <rect x="22" y="305" width="149" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="320" fill="#D7E3DC" font-size="14">Node.js/Express</text>
+    <rect x="177" y="305" width="149" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="184" y="320" fill="#D7E3DC" font-size="14">Prisma + SQLite</text>
+    <rect x="22" y="332" width="50" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="29" y="347" fill="#D7E3DC" font-size="14">Groq</text>
+    <rect x="78" y="332" width="95" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="85" y="347" fill="#D7E3DC" font-size="14">Hindsight</text>
+    <rect x="179" y="332" width="59" height="21" rx="4" fill="#0B120E" stroke="#8FA39A"/>
+    <text x="186" y="347" fill="#D7E3DC" font-size="14">Clerk</text>
+    <text x="22" y="376" fill="#B08D57" font-size="14">github.com/meetkapadia1710-tech/dea</text>
+    <text x="22" y="394" fill="#B08D57" font-size="14">l-intelligence-agent</text>
+  </g>
+</svg>

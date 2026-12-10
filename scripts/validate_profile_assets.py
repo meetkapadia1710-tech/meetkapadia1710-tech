@@ -127,7 +127,8 @@ def validate_assets(directory, filenames=EXPECTED_ASSETS):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', nargs='?', type=Path, default=Path('dist'))
-    parser.add_argument('--asset', action='append', choices=(*EXPECTED_ASSETS, 'doomsday-countdown.svg'),
+    parser.add_argument('--asset', action='append',
+                        choices=(*EXPECTED_ASSETS, 'doomsday-countdown.svg', 'last-signal.svg'),
                         help='Validate only this asset; repeat for multiple assets')
     args = parser.parse_args()
     try:

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="88" viewBox="0 0 760 88" role="img" aria-labelledby="title description">
+  <title id="title">📜 DECREES · Certifications</title>
+  <desc id="description">Certifications</desc>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#2FBF71" stop-opacity=".16"/><stop offset="1" stop-color="#2FBF71" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="760" height="88" rx="8" fill="#0B120E"/>
+  <ellipse cx="225" cy="44" rx="225" ry="42" fill="url(#glow)"/>
+  <path d="M12 33V12h34m668 0h34v21M12 55v21h34m668 0h34V55M675 45h44m-8-5 8 5-8 5" fill="none" stroke="#B08D57" stroke-width="1.6"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="30" y="40" fill="#D7E3DC" font-size="30" font-weight="700">📜 DECREES</text>
+    <text x="30" y="68" fill="#8FA39A" font-size="23">Certifications</text>
+  </g>
+</svg>

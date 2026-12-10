@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="258" viewBox="0 0 820 258" role="img" aria-labelledby="title description">
   <title id="title">Meet Kapadia</title>
-  <desc id="description">The last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering. An original hooded figure in angular steel armor stands in the rain.</desc>
+  <desc id="description">The last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering. An original hooded figure in angular steel armor stands in the rain under a faint emerald flash.</desc>
   <defs>
     <linearGradient id="field" x2="100%" y2="100%">
       <stop stop-color="#070B09"/>
@@ -36,13 +36,19 @@
   </defs>
   <style>
     .rain { animation: fall 13s linear infinite; }
+    .flash { opacity: 0; animation: lightning 20s linear infinite; }
     @keyframes fall { to { transform: translate(-102px, 75px); } }
-    @media (prefers-reduced-motion: reduce) { .rain { animation: none; } }
+    @keyframes lightning {
+      0%, 98.8%, 99.4%, 100% { opacity: 0; }
+      99.05% { opacity: .16; }
+    }
+    @media (prefers-reduced-motion: reduce) { .rain, .flash { animation: none; } }
   </style>
   <g clip-path="url(#frame)">
     <rect width="820" height="258" fill="url(#field)"/>
     <ellipse cx="499" cy="111" rx="328" ry="139" fill="url(#glow)"/>
     <rect class="rain" x="0" y="-75" width="922" height="333" fill="url(#rain)" opacity=".16"/>
+    <path class="flash" d="M752 0l-31 23 11 9-30 23 18 6-29 30" fill="none" stroke="#2FBF71" stroke-width="2.5"/>
     <path d="M0 232H239L280 218H820V258H0Z" fill="#070B09" opacity=".56"/>
     <path d="M0 232H239L280 218H820" fill="none" stroke="#B08D57" stroke-opacity=".4"/>
     <path d="M22 248l23-52 57-29 80-9 68 27 46 63Z" fill="#070B09" stroke="#4A5A53"/>

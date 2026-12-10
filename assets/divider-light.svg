@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="18" viewBox="0 0 820 18" role="img" aria-labelledby="title description">
+  <title id="title">Bronze and emerald section divider</title>
+  <desc id="description">A small green diamond marks the center of the bronze rule.</desc>
+  <rect width="820" height="18" rx="4" fill="#EEF2EE"/>
+  <path d="M0 9h395m30 0h395" stroke="#8A6A35"/>
+  <path d="M401 9l9-6 9 6-9 6Z" fill="#14532D" stroke="#8A6A35"/>
+  <path d="M407 9h6" stroke="#2FBF71"/>
+</svg>

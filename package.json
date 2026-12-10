@@ -1,0 +1,8 @@
+{
+  "name": "profile-artwork",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "simple-icons": "16.40.0"
+  }
+}
