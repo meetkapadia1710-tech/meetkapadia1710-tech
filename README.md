@@ -63,7 +63,6 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/repograde-light.svg"><img src="assets/projects/repograde.svg" alt="RepoGrade — AI-Powered GitHub Repository Intelligence Platform (shipped)" width="374"/></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/jarvis-light.svg"><img src="assets/projects/jarvis.svg" alt="J.A.R.V.I.S — Offline-First Voice AI Assistant (shipped)" width="374"/></picture>
 <a href="https://github.com/meetkapadia1710-tech/Engram"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/engram-light.svg"><img src="assets/projects/engram.svg" alt="Engram — Memory Platform for AI Agents" width="374"/></picture></a>
 <a href="https://github.com/meetkapadia1710-tech/deal-intelligence-agent"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/dealai-light.svg"><img src="assets/projects/dealai.svg" alt="DealAI — Persistent-Memory Sales Intelligence" width="374"/></picture></a>
 <a href="https://github.com/meetkapadia1710-tech/PickleRage_Booking"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/playhub-light.svg"><img src="assets/projects/playhub.svg" alt="PlayHub — Cross-Platform Turf Booking Application" width="374"/></picture></a>
@@ -87,21 +86,6 @@ A full monorepo platform that crawls GitHub repositories, scores them, and auto-
 | **Source**<br/>Not currently available through a public GitHub repository |
 
 RepoGrade was engineered as a production monorepo from day one — shared types across the extension, web app, and Action, with an AI backend that grounds every generated artifact in real parsed source rather than generic templates.
-
-### ▸ J.A.R.V.I.S — Offline-First Voice AI Assistant
-
-A modular, offline-first, voice-controlled personal AI assistant built solo in Python, with a live control-surface dashboard and a hardened concurrency model.
-
-| Details |
-|---|
-| **Stack**<br/>Python · FastAPI + WebSocket · Groq / Ollama / OpenAI / Gemini (swappable brain) · Whisper / faster-whisper · Kokoro / Piper / Edge TTS |
-| **Scale**<br/>9-module architecture (brain, voice, tools, memory, conversation, events, server, config) · 29 orchestrated tools |
-| **Performance**<br/>Streaming sentence-level TTS synthesis with barge-in, latency instrumentation across the full pipeline |
-| **Security**<br/>Atomic writes, locked singletons, config validation, and a production-hardening pass for loop resilience |
-| **Impact**<br/>Fully offline-capable personal assistant with semantic long-term memory and RAG over personal documents |
-| **Source**<br/>Not currently available through a public GitHub repository |
-
-Identified and resolved two real concurrency bugs during hardening — a speech-contention race without a global lock, and an auto-memory dedup race against stale snapshots — the kind of systems-level debugging that separates a demo from a product.
 
 ### ▸ Engram — Memory Platform for AI Agents
 
@@ -287,7 +271,7 @@ Design and delivery of production web platforms for real clients across industri
 </picture>
 </h2>
 
-<p align="center"><a href="#achievements-details"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tables/achievements-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tables/achievements-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tables/achievements-light.svg"><img src="assets/tables/achievements.svg" alt="HackBaroda Participant: Built and demoed Deal Intelligence Agent, a persistent-memory AI sales assistant, under hackathon time constraints. ISRO Bharatiya Antariksh Hackathon 2026: Idea submission (participation certificate). 784 LeetCode Problems Solved: Consistent algorithmic problem-solving practice across difficulty tiers. Competitive Programming: Active on CodeChef (rating: 1462) and LeetCode. Solo-Built Production Systems: Architected and shipped multi-module systems (J.A.R.V.I.S, RepoGrade) independently, end to end" width="760"/></picture></a></p>
+<p align="center"><a href="#achievements-details"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tables/achievements-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tables/achievements-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tables/achievements-light.svg"><img src="assets/tables/achievements.svg" alt="HackBaroda Participant: Built and demoed Deal Intelligence Agent, a persistent-memory AI sales assistant, under hackathon time constraints. ISRO Bharatiya Antariksh Hackathon 2026: Idea submission (participation certificate). 784 LeetCode Problems Solved: Consistent algorithmic problem-solving practice across difficulty tiers. Competitive Programming: Active on CodeChef (rating: 1462) and LeetCode. Solo-Built Production Systems: Architected and shipped multi-module systems such as RepoGrade independently, end to end" width="760"/></picture></a></p>
 
 <a name="achievements-details"></a>
 
@@ -300,7 +284,7 @@ Design and delivery of production web platforms for real clients across industri
 | **ISRO Bharatiya Antariksh Hackathon 2026** | Idea submission (participation certificate) |
 | 💻 **784 LeetCode Problems Solved** | Consistent algorithmic problem-solving practice across difficulty tiers |
 | 📈 **Competitive Programming** | Active on [CodeChef](https://www.codechef.com/users/neat_otters_97) (rating: 1462) and LeetCode |
-| ⚙️ **Solo-Built Production Systems** | Architected and shipped multi-module systems (J.A.R.V.I.S, RepoGrade) independently, end to end |
+| ⚙️ **Solo-Built Production Systems** | Architected and shipped multi-module systems such as RepoGrade independently, end to end |
 
 </details>
 
@@ -404,7 +388,6 @@ Current_Status:
     - "Money - Mint: Comprehensive Finance Tracker Ecosystem"
     - "Automated OCR-to-Database Extractor for JEE Questions"
     - "RepoGrade — AI-grounded GitHub Intelligence Platform"
-    - "J.A.R.V.I.S — Offline-First Voice AI Assistant"
     - "NetPassport — network capability scanner"
     - "MeetOS portfolio"
   Exploring:
