@@ -1,6 +1,5 @@
 """Render the proof strip, retaining the latest verified values independently."""
 import argparse
-from datetime import datetime, timezone
 from html import escape
 import json
 from pathlib import Path
@@ -8,7 +7,6 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 
-from generate_doomsday_countdown import CARD_DATES, countdown_labels
 from generate_profile_art import panel
 from note_art import palette, rosette, seal
 from outlined_type import Type, svg
@@ -54,45 +52,28 @@ def latest_counts(checked_in, fetch_text=fetch):
     return counts
 
 
-def countdown_tile(day):
-    """The fourth counter: a day count, then the release, then the internship notice."""
-    title = countdown_labels(day)[0].title()
-    remaining = (CARD_DATES['release'] - day).days
-    if remaining > 0:
-        return (str(remaining),), f'{"Day" if remaining == 1 else "Days"} to Doomsday'
-    if day < CARD_DATES['internships']:
-        return ('Now in', 'theaters'), title
-    return ('Open to', 'internships'), 'SDE & Full-Stack'
-
-
-def render(counts, projects, day, light, mobile=False):
+def render(counts, projects, light, mobile=False):
     text = Type()
     ink = palette(light)
-    notice, caption = countdown_tile(day)
-    tiles = (((str(counts['leetcode']),), 'LeetCode solved'), ((str(counts['codechef']),), 'CodeChef rating'),
-             ((str(projects),), 'Flagship projects'), (notice, caption))
-    columns, cell, width, height = (2, 210, 420, 268) if mobile else (4, 190, 760, 136)
+    tiles = ((counts['leetcode'], 'LeetCode solved'), (counts['codechef'], 'CodeChef rating'),
+             (projects, 'Flagship projects'))
+    width, height = 420 if mobile else 760, 136
+    cell = width / len(tiles)
+    number, caption, radius = (56, 16, 64) if mobile else (70, 18, 88)
     under, border = panel(width, height, ink)
     parts = []
-    for index, (lines, label) in enumerate(tiles):
-        middle, drop = (index % columns + .5) * cell, index // columns * 132
-        tile = []
-        mark = rosette(f'tile-{index}', seal(label if index < 3 else 'doomsday', 88, (ink.gold, ink.emerald)),
-                       .8, .34 if light else .3)
-        tile.append(f'<g transform="translate({middle} 60)">{mark}</g>')
-        if index % columns:
-            tile.append(f'<path d="M{index % columns * cell} 16v104" stroke="{ink.gold}" stroke-width="2.600" '
+    for index, (count, label) in enumerate(tiles):
+        middle = round((index + .5) * cell, 1)
+        mark = rosette(f'tile-{index}', seal(label, radius, (ink.gold, ink.emerald)), .8, .34 if light else .3)
+        parts.append(f'<g transform="translate({middle} 60)">{mark}</g>')
+        if index:
+            parts.append(f'<path d="M{round(index * cell, 1)} 16v104" stroke="{ink.gold}" stroke-width="2.600" '
                          'stroke-linecap="round" stroke-dasharray="0 8"/>')
-        if len(lines) == 1:
-            tile.append(text.line(middle, 82, lines[0], 70, ink.ink, 'serif', align='center'))
-        else:
-            tile += [text.line(middle, 50 + row * 34, line, 37, ink.ink, 'serif', align='center')
-                      for row, line in enumerate(lines)]
-        tile.append(text.line(middle, 113, label, 18, ink.ink, weight=600, align='center'))
-        parts.append(f'<g transform="translate(0 {drop})">{"".join(tile)}</g>')
-    description = ' · '.join(f'{" ".join(lines)} {label}' for lines, label in tiles)
+        parts += [text.line(middle, 82, str(count), number, ink.ink, 'serif', align='center'),
+                  text.line(middle, 113, label, caption, ink.ink, weight=600, align='center')]
+    description = ' · '.join(f'{count} {label}' for count, label in tiles)
     metadata = f'<metadata>{escape(json.dumps(counts, sort_keys=True))}</metadata>'
-    return svg(width, height, 'Profile proof and countdown', description,
+    return svg(width, height, 'Profile proof', description,
                f'{metadata}{under}<g clip-path="url(#panel)">{"".join(parts)}</g>{border}', text)
 
 
@@ -104,10 +85,9 @@ def main():
     checked_in = valid_counts(json.loads((ROOT / 'data/proof.json').read_text(encoding='utf-8')))
     counts = latest_counts(checked_in) if args.live else checked_in
     projects = json.loads((ROOT / 'data/projects.json').read_text(encoding='utf-8'))
-    today = datetime.now(timezone.utc).date()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for light, mobile in ((False, False), (True, False), (False, True), (True, True)):
-        card = render(counts, len(projects['featured']), today, light, mobile)
+        card = render(counts, len(projects['featured']), light, mobile)
         filename = f'proof{"-mobile" if mobile else ""}{"-light" if light else ""}.svg'
         (args.output_dir / filename).write_text(card, encoding='utf-8', newline='\n')
 
