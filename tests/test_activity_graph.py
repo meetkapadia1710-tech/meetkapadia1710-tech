@@ -1,6 +1,7 @@
 import importlib.util
 import io
 import json
+import sys
 import tempfile
 import unittest
 from datetime import date, datetime, timedelta, timezone
@@ -8,6 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 spec = importlib.util.spec_from_file_location(
     'graph', Path(__file__).resolve().parents[1] / 'scripts/generate_activity_graph.py')
 graph = importlib.util.module_from_spec(spec)

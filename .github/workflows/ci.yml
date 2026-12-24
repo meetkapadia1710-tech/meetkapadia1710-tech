@@ -19,14 +19,20 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Install the artwork dependencies
+        run: python3 -m pip install --disable-pip-version-check -r scripts/requirements-art.txt
+
       - name: Test asset validation
         run: python3 -m unittest discover -s tests -v
 
       - name: Verify committed theme artwork
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
+          python3 scripts/generate_hero.py
           python3 scripts/generate_profile_art.py
           node scripts/generate_tech_icons.mjs
+          # Register new files first: a plain diff ignores artwork nobody committed.
+          git add --intent-to-add -- assets
           git diff --exit-code -- assets
 
       - name: Validate GitHub Actions workflows

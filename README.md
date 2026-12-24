@@ -1,44 +1,19 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header.svg" alt="Meet Kapadia, last engineer standing. Software Engineer, AI Systems, and Full Stack Product Engineering." width="760"/>
-</picture>
+<a href="#about-me"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg">
+<source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+<img src="assets/header.svg" width="760" alt="Meet Kapadia. The Last Engineer Standing. Software Engineer, AI Systems, and Full-Stack. IIIT Vadodara, B.Tech CSE 2024–2028, Gujarat, India."/>
+</picture></a>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="assets/typing.svg" alt="Building production-grade AI + full-stack systems. Distributed systems · concurrency · performance. Rule the stack. Ship the product." width="760"/>
-</a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg"><img src="assets/typing.svg" alt="Production-grade AI + full-stack systems. Distributed systems · concurrency · performance. Rule the stack. Ship the product." width="760"/></picture>
 
-<br/>
+<p><a href="https://meet-material-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/portfolio-light.svg"><img src="assets/buttons/portfolio.svg" alt="Portfolio" width="132"/></picture></a> <a href="https://meetdevos.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/meetos-light.svg"><img src="assets/buttons/meetos.svg" alt="MeetOS" width="132"/></picture></a> <a href="https://linkedin.com/in/meet-kapadia17"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin.svg" alt="LinkedIn" width="132"/></picture></a> <a href="mailto:meetkapadia1710@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email.svg" alt="Email" width="132"/></picture></a></p>
 
-<img alt="Avengers: Doomsday release countdown and internship availability card" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/doomsday-countdown.svg" width="380"/>
+<p><a href="#achievements"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/proof-mobile-light.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/proof-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/proof-light.svg"><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/proof.svg" alt="Profile stats: LeetCode problems solved, CodeChef rating, flagship projects, and the Doomsday countdown." width="760"/></picture></a></p>
 
-<br/>
-
-<img alt="IIIT Vadodara — B.Tech CSE, 2024–2028" src="https://img.shields.io/badge/IIIT%20Vadodara-B.Tech%20CSE%20%2724--%2728-2FBF71?style=flat-square&labelColor=0B120E"/>
-<img alt="📍 — Gujarat, India" src="https://img.shields.io/badge/📍-Gujarat%2C%20India-14532D?style=flat-square&labelColor=0B120E"/>
-
-<p>
-<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-14532D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B120E"/></a>
-<a href="mailto:meetkapadia1710@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-14532D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-2FBF71?style=for-the-badge&logo=github&logoColor=white&labelColor=0B120E"/></a>
-</p>
-
-<p>
-<a href="https://hits.sh/github.com/meetkapadia1710-tech/"><img alt="Profile view counter" src="https://hits.sh/github.com/meetkapadia1710-tech.svg?style=flat-square&amp;label=Profile%20Views&amp;color=2FBF71&amp;labelColor=0B120E&amp;extraCount=200"/></a>
-</p>
-
-<p><a href="#featured-projects">Projects</a> · <a href="#tech-stack">Stack</a> · <a href="#experience">Experience</a> · <a href="#connect">Contact</a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg">
-  <img alt="Animated snake tracing the GitHub contribution calendar" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" width="760"/>
-</picture>
-
-<p><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/last-signal.svg" alt="Last Signal: most recently pushed public GitHub repository and push date" width="760"/></p>
+<p><a href="#featured-projects"><picture><source media="(prefers-color-scheme: light)" srcset="assets/nav/projects-light.svg"><img src="assets/nav/projects.svg" alt="Projects" width="79"/></picture></a> <a href="#tech-stack"><picture><source media="(prefers-color-scheme: light)" srcset="assets/nav/stack-light.svg"><img src="assets/nav/stack.svg" alt="Stack" width="60"/></picture></a> <a href="#experience"><picture><source media="(prefers-color-scheme: light)" srcset="assets/nav/experience-light.svg"><img src="assets/nav/experience.svg" alt="Experience" width="100"/></picture></a> <a href="#connect"><picture><source media="(prefers-color-scheme: light)" srcset="assets/nav/contact-light.svg"><img src="assets/nav/contact.svg" alt="Contact" width="76"/></picture></a></p>
 
 </div>
 
@@ -46,7 +21,7 @@
 
 <div align="center"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+  <img src="assets/divider.svg" alt="" width="760"/>
 </picture></div>
 
 <a name="about-me"></a><a name="-survivor-profile"></a><a name="-behind-the-mask--about"></a>
@@ -54,18 +29,13 @@
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/about-me-light.svg">
-  <img src="assets/headings/about-me.svg" alt="🛡️ BEHIND THE MASK · About" width="760"/>
+  <img src="assets/headings/about-me.svg" alt="About" width="760"/>
 </picture>
 </h2>
 
-<div align="center"><img src="assets/boot.svg" alt="About Meet Kapadia: role, education, location, and roles open to" width="760"/></div>
+<p align="center"><a href="#open-to"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/boot-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/boot-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/boot-light.svg"><img src="assets/boot.svg" alt="About Meet Kapadia: role, education, location, and roles open to" width="760"/></picture></a></p>
 
-```yaml
-name: "Meet Kapadia"
-role: "Software Engineer · AI/ML Engineer · Full-Stack Product Builder"
-education: "B.Tech CSE, IIIT Vadodara (2024 – 2028)"
-focus: ["Systems Engineering", "AI Agents & LLM Orchestration", "Full-Stack Product Design"]
-```
+**Focus:** Systems Engineering · AI Agents & LLM Orchestration · Full-Stack Product Design
 
 I'm a Computer Science undergraduate at **IIIT Vadodara** who builds production-grade, visually ambitious software — end to end. My work spans **distributed and concurrent systems**, **AI/LLM-powered agents with persistent memory**, and **full-stack products** engineered with the same rigor as their design.
 
@@ -78,43 +48,32 @@ I focus on clear architecture, reliable concurrent systems, and interfaces that 
 <h3 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/open-to-light.svg">
-  <img src="assets/headings/open-to.svg" alt="⚔️ OPEN TO COMMAND · Open To" width="760"/>
+  <img src="assets/headings/open-to.svg" alt="Open To" width="760"/>
 </picture>
 </h3>
-**Software Engineer Internships (SDE)** • **Full-Stack Engineering Roles**<br/>
-**AI/ML & Applied LLM Engineering** • **Systems & Backend Engineering**<br/>
-**Open Source Collaboration**
+<strong>Software Engineer Internships (SDE)</strong> • <strong>Full-Stack Engineering Roles</strong><br/>
+<strong>AI/ML &amp; Applied LLM Engineering</strong> • <strong>Systems &amp; Backend Engineering</strong><br/>
+<strong>Open Source Collaboration</strong>
 
 </div>
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
 
 <a name="featured-projects"></a><a name="-fortified-builds"></a><a name="-conquests--featured-projects"></a>
 
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/featured-projects-light.svg">
-  <img src="assets/headings/featured-projects.svg" alt="🏰 CONQUESTS · Featured Projects" width="760"/>
+  <img src="assets/headings/featured-projects.svg" alt="Featured Projects" width="760"/>
 </picture>
 </h2>
 
-<table width="760" align="center">
-  <tr>
-    <td width="50%" align="center"><img src="assets/projects/repograde.svg" alt="RepoGrade — AI-Powered GitHub Repository Intelligence Platform dossier" width="100%"/></td>
-    <td width="50%" align="center"><img src="assets/projects/jarvis.svg" alt="J.A.R.V.I.S — Offline-First Voice AI Assistant dossier" width="100%"/></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/Engram"><img src="assets/projects/engram.svg" alt="Engram — Memory Platform for AI Agents dossier" width="100%"/></a></td>
-    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/deal-intelligence-agent"><img src="assets/projects/dealai.svg" alt="DealAI — Persistent-Memory Sales Intelligence dossier" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/PickleRage_Booking"><img src="assets/projects/playhub.svg" alt="PlayHub — Cross-Platform Turf Booking Application dossier" width="100%"/></a></td>
-    <td width="50%" align="center"><img src="assets/projects/paymatrix.svg" alt="PayMatrix — Group Expense Settlement with AI Bill Scanning dossier" width="100%"/></td>
-  </tr>
-</table>
+<p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/repograde-light.svg"><img src="assets/projects/repograde.svg" alt="RepoGrade — AI-Powered GitHub Repository Intelligence Platform (shipped)" width="374"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/jarvis-light.svg"><img src="assets/projects/jarvis.svg" alt="J.A.R.V.I.S — Offline-First Voice AI Assistant (shipped)" width="374"/></picture>
+<a href="https://github.com/meetkapadia1710-tech/Engram"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/engram-light.svg"><img src="assets/projects/engram.svg" alt="Engram — Memory Platform for AI Agents" width="374"/></picture></a>
+<a href="https://github.com/meetkapadia1710-tech/deal-intelligence-agent"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/dealai-light.svg"><img src="assets/projects/dealai.svg" alt="DealAI — Persistent-Memory Sales Intelligence" width="374"/></picture></a>
+<a href="https://github.com/meetkapadia1710-tech/PickleRage_Booking"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/playhub-light.svg"><img src="assets/projects/playhub.svg" alt="PlayHub — Cross-Platform Turf Booking Application" width="374"/></picture></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/paymatrix-light.svg"><img src="assets/projects/paymatrix.svg" alt="PayMatrix — Group Expense Settlement with AI Bill Scanning" width="374"/></picture>
+</p>
 
 <details>
 <summary>Full details</summary>
@@ -210,7 +169,7 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 
 <div align="center"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+  <img src="assets/divider.svg" alt="" width="760"/>
 </picture></div>
 
 <a name="more-builds"></a><a name="-side-campaigns--more-builds"></a>
@@ -218,20 +177,16 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/more-builds-light.svg">
-  <img src="assets/headings/more-builds.svg" alt="🗡️ SIDE CAMPAIGNS · More Builds" width="760"/>
+  <img src="assets/headings/more-builds.svg" alt="More Builds" width="760"/>
 </picture>
 </h2>
 
-<table width="760" align="center">
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/meetkapadia1710-tech/NetPassport"><img src="assets/projects/netpassport.svg" alt="NetPassport dossier" width="100%"/></a></td>
-    <td width="50%" align="center"><a href="https://meetdevos.vercel.app/"><img src="assets/projects/meetos.svg" alt="MeetOS dossier" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/DISHANT4714Y/API_TRAFFIC_OPTIMIZER"><img src="assets/projects/api-traffic-optimizer.svg" alt="API Traffic Optimizer dossier" width="100%"/></a></td>
-    <td width="50%" align="center"><a href="https://github.com/DhirGoplani/Learn_Flex"><img src="assets/projects/learnflex.svg" alt="LearnFlex dossier" width="100%"/></a></td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/meetkapadia1710-tech/NetPassport"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/netpassport-light.svg"><img src="assets/projects/netpassport.svg" alt="NetPassport (in progress)" width="374"/></picture></a>
+<a href="https://meetdevos.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/meetos-light.svg"><img src="assets/projects/meetos.svg" alt="MeetOS" width="374"/></picture></a>
+<a href="https://github.com/DISHANT4714Y/API_TRAFFIC_OPTIMIZER"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/api-traffic-optimizer-light.svg"><img src="assets/projects/api-traffic-optimizer.svg" alt="API Traffic Optimizer" width="374"/></picture></a>
+<a href="https://github.com/DhirGoplani/Learn_Flex"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/learnflex-light.svg"><img src="assets/projects/learnflex.svg" alt="LearnFlex" width="374"/></picture></a>
+</p>
 
 <details>
 <summary>Full details</summary>
@@ -245,17 +200,12 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 
 </details>
 
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
-
 <a name="tech-stack"></a><a name="-survival-kit"></a><a name="-the-arsenal--tech-stack"></a>
 
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/tech-stack-light.svg">
-  <img src="assets/headings/tech-stack.svg" alt="🔩 THE ARSENAL · Tech Stack" width="760"/>
+  <img src="assets/headings/tech-stack.svg" alt="Tech Stack" width="760"/>
 </picture>
 </h2>
 
@@ -263,35 +213,37 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 
 **Languages**
 
-<img alt="Languages: C++, Python, Java, JavaScript, TypeScript, C, and Go" src="assets/tech/languages.svg" width="760"/>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tech/languages-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tech/languages-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tech/languages-light.svg"><img src="assets/tech/languages.svg" alt="Languages: C++, Python, Java, JavaScript, TypeScript, C, and Go" width="760"/></picture>
 
 **Frontend**
 
-<img alt="Frontend: React, Next.js, Tailwind CSS, Redux, Three.js, HTML, and CSS" src="assets/tech/frontend.svg" width="760"/>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tech/frontend-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tech/frontend-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tech/frontend-light.svg"><img src="assets/tech/frontend.svg" alt="Frontend: React, Next.js, Tailwind CSS, Redux, Three.js, HTML, and CSS" width="760"/></picture>
 
 **Backend & Databases**
 
-<img alt="Backend and databases: Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite, Firebase, Prisma, and Redis" src="assets/tech/backend.svg" width="760"/>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tech/backend-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tech/backend-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tech/backend-light.svg"><img src="assets/tech/backend.svg" alt="Backend and databases: Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite, Firebase, Prisma, and Redis" width="760"/></picture>
 
 **Cloud, DevOps & Tooling**
 
-<img alt="Tools: Docker, Vercel, GitHub Actions, Git, GitHub, VS Code, Figma, and Postman" src="assets/tech/tools.svg" width="760"/>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tech/tools-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tech/tools-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tech/tools-light.svg"><img src="assets/tech/tools.svg" alt="Tools: Docker, Vercel, GitHub Actions, Git, GitHub, VS Code, Figma, and Postman" width="760"/></picture>
 
 </div>
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
 
 <a name="ai--ml-engineering"></a><a name="-the-machine-core"></a><a name="-latverian-sorcery--science--ai--ml"></a>
 
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/ai--ml-engineering-light.svg">
-  <img src="assets/headings/ai--ml-engineering.svg" alt="🧪 LATVERIAN SORCERY × SCIENCE · AI / ML" width="760"/>
+  <img src="assets/headings/ai--ml-engineering.svg" alt="AI / ML" width="760"/>
 </picture>
 </h2>
+
+<p align="center"><a href="#ai-ml-details"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tables/ai-ml-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tables/ai-ml-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tables/ai-ml-light.svg"><img src="assets/tables/ai-ml.svg" alt="LLM Orchestration: Multi-provider routing across Groq, OpenAI, Gemini &amp; Ollama with swappable &quot;brain&quot; abstraction. Agentic Systems: Tool-calling agents (20–29 tools), event-driven architectures, thread-safe orchestration layers. Persistent / Vector Memory: Hindsight vector memory (retain · recall · reflect), semantic long-term memory with auto-extraction. RAG Pipelines: Retrieval-augmented generation over personal/document corpora. Voice AI: Wake-word detection (openWakeWord + Silero VAD), Whisper/faster-whisper transcription, streaming TTS with barge-in. AI-Grounded Code Intelligence: LLM-driven repository scoring &amp; README generation grounded in real source code (Gemini-backed)" width="760"/></picture></a></p>
+
+<a name="ai-ml-details"></a>
+
+<details>
+<summary>Text table</summary>
 
 | Domain | What I work on |
 |---|---|
@@ -302,20 +254,17 @@ Combines debt-graph simplification with receipt scanning to make shared expenses
 | **Voice AI** | Wake-word detection (openWakeWord + Silero VAD), Whisper/faster-whisper transcription, streaming TTS with barge-in |
 | **AI-Grounded Code Intelligence** | LLM-driven repository scoring & README generation grounded in real source code (Gemini-backed) |
 
+</details>
+
 
 **Learning:** Generative AI with LangGraph and LangChain.
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
 
 <a name="experience"></a><a name="-field-operations"></a><a name="-the-domain--experience"></a>
 
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/experience-light.svg">
-  <img src="assets/headings/experience.svg" alt="👑 THE DOMAIN · Experience" width="760"/>
+  <img src="assets/headings/experience.svg" alt="Experience" width="760"/>
 </picture>
 </h2>
 
@@ -334,19 +283,21 @@ Design and delivery of production web platforms for real clients across industri
 
 **Skills:** `Next.js` `React Three Fiber` `TypeScript` `Firebase` `Tailwind CSS` `Client Communication` `Production Deployment`
 
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
-
 <a name="achievements"></a><a name="-survival-record"></a><a name="-spoils-of-war--achievements"></a>
 
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/achievements-light.svg">
-  <img src="assets/headings/achievements.svg" alt="🎖️ SPOILS OF WAR · Achievements" width="760"/>
+  <img src="assets/headings/achievements.svg" alt="Achievements" width="760"/>
 </picture>
 </h2>
+
+<p align="center"><a href="#achievements-details"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tables/achievements-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tables/achievements-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tables/achievements-light.svg"><img src="assets/tables/achievements.svg" alt="HackBaroda Participant: Built and demoed Deal Intelligence Agent, a persistent-memory AI sales assistant, under hackathon time constraints. ISRO Bharatiya Antariksh Hackathon 2026: Idea submission (participation certificate). 784 LeetCode Problems Solved: Consistent algorithmic problem-solving practice across difficulty tiers. Competitive Programming: Active on CodeChef (rating: 1462) and LeetCode. Solo-Built Production Systems: Architected and shipped multi-module systems (J.A.R.V.I.S, RepoGrade) independently, end to end" width="760"/></picture></a></p>
+
+<a name="achievements-details"></a>
+
+<details>
+<summary>Text table</summary>
 
 | Recognition | Details |
 |---|---|
@@ -356,10 +307,7 @@ Design and delivery of production web platforms for real clients across industri
 | 📈 **Competitive Programming** | Active on [CodeChef](https://www.codechef.com/users/neat_otters_97) (rating: 1462) and LeetCode |
 | ⚙️ **Solo-Built Production Systems** | Architected and shipped multi-module systems (J.A.R.V.I.S, RepoGrade) independently, end to end |
 
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
+</details>
 
 <a name="certifications"></a><a name="-clearance-levels"></a><a name="-decrees--certifications"></a>
 
@@ -367,32 +315,17 @@ Design and delivery of production web platforms for real clients across industri
 <summary>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/certifications-light.svg">
-  <img src="assets/headings/certifications.svg" alt="📜 DECREES · Certifications" width="760"/>
+  <img src="assets/headings/certifications.svg" alt="Certifications" width="760"/>
 </picture>
 </summary>
 
 <div align="center">
 
-**Cloud & AI**
-
-<img alt="Oracle — OCI 2025 Generative AI Professional" src="https://img.shields.io/badge/Oracle-OCI%202025%20Generative%20AI%20Professional-14532D?style=flat-square&logo=oracle&logoColor=white&labelColor=0B120E"/>
-
-**Full-Stack Web Development**
-
-<img alt="Apna College — Delta Full Stack (MERN)" src="https://img.shields.io/badge/Apna%20College-Delta%20Full%20Stack%20(MERN)-2FBF71?style=flat-square&logoColor=white&labelColor=0B120E"/>
-
-**AI Workshops**
-
-<img alt="IIT Bombay — AI Workshop" src="https://img.shields.io/badge/IIT%20Bombay-AI%20Workshop-2FBF71?style=flat-square&logoColor=white&labelColor=0B120E"/>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tables/certifications-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/tables/certifications-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tables/certifications-light.svg"><img src="assets/tables/certifications.svg" alt="Oracle: OCI 2025 Generative AI Professional. Apna College: Delta Full Stack (MERN). IIT Bombay: AI Workshop" width="760"/></picture>
 
 </div>
 
 </details>
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
 
 <a name="coding-profiles"></a><a name="-combat-logs"></a><a name="-combat-logs--coding-profiles"></a>
 
@@ -400,29 +333,19 @@ Design and delivery of production web platforms for real clients across industri
 <summary>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/coding-profiles-light.svg">
-  <img src="assets/headings/coding-profiles.svg" alt="⚙️ COMBAT LOGS · Coding Profiles" width="760"/>
+  <img src="assets/headings/coding-profiles.svg" alt="Coding Profiles" width="760"/>
 </picture>
 </summary>
 
 <div align="center">
 
-<p>
-<a href="https://leetcode.com/Code-Hacker_17"><img alt="LeetCode — 784 Solved" src="https://img.shields.io/badge/LeetCode-784%20Solved-2FBF71?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><img alt="GeeksforGeeks — Profile" src="https://img.shields.io/badge/GeeksforGeeks-Profile-14532D?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://www.codechef.com/users/neat_otters_97"><img alt="CodeChef — Rating 1462" src="https://img.shields.io/badge/CodeChef-Rating%201462-14532D?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://codolio.com/profile/Lucifer_17"><img alt="Codolio — Unified Profile" src="https://img.shields.io/badge/Codolio-Unified%20Profile-2FBF71?style=for-the-badge&labelColor=0B120E"/></a>
-</p>
+<p><a href="https://leetcode.com/Code-Hacker_17"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/leetcode-light.svg"><img src="assets/buttons/leetcode.svg" alt="LeetCode" width="132"/></picture></a> <a href="https://www.geeksforgeeks.org/profile/meetkapa9w1y"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/geeksforgeeks-light.svg"><img src="assets/buttons/geeksforgeeks.svg" alt="GeeksforGeeks" width="160"/></picture></a> <a href="https://www.codechef.com/users/neat_otters_97"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/codechef-light.svg"><img src="assets/buttons/codechef.svg" alt="CodeChef" width="132"/></picture></a> <a href="https://codolio.com/profile/Lucifer_17"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/codolio-light.svg"><img src="assets/buttons/codolio.svg" alt="Codolio" width="132"/></picture></a></p>
 
-<img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&animation=false&font=Fira%20Code&colors=070B09,0B120E,D7E3DC,8FA39A,2FBF71,5CFFA0,B08D57,14532D" width="760"/>
+<a href="https://leetcode.com/Code-Hacker_17"><picture><source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=light&amp;animation=false&amp;font=Georgia&amp;colors=E3EEDF,D3E3D0,0A3622,38604A,14704A,0FA765,7C5310,9DBFA5"><img alt="LeetCode profile statistics for Code-Hacker_17" src="https://leetcard.jacoblin.cool/Code-Hacker_17?theme=dark&amp;animation=false&amp;font=Georgia&amp;colors=0A2419,143A29,E3F1E2,A9C9B4,4CCB87,6BFFB0,E2B85F,2F6B4C" width="760"/></picture></a>
 
 </div>
 
 </details>
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
 
 <a name="github-analytics"></a><a name="-telemetry"></a><a name="-surveillance--github-analytics"></a>
 
@@ -430,24 +353,19 @@ Design and delivery of production web platforms for real clients across industri
 <summary>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/github-analytics-light.svg">
-  <img src="assets/headings/github-analytics.svg" alt="📡 SURVEILLANCE · GitHub Analytics" width="760"/>
+  <img src="assets/headings/github-analytics.svg" alt="GitHub Analytics" width="760"/>
 </picture>
 </summary>
 
 <div align="center">
 
-<img alt="GitHub activity statistics" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-stats.svg" width="760"/>
+<a href="https://github.com/meetkapadia1710-tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-stats-light.svg"><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-stats.svg" alt="GitHub activity statistics" width="760"/></picture></a>
 
-<img alt="Most-used languages in public GitHub repositories" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-top-langs.svg" width="760"/>
+<a href="https://github.com/meetkapadia1710-tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-top-langs-light.svg"><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-top-langs.svg" alt="Most-used languages in public GitHub repositories" width="760"/></picture></a>
 
 </div>
 
 </details>
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
 
 <a name="contribution-activity"></a><a name="-signal-trace"></a><a name="-signal-in-the-rain--contribution-activity"></a>
 
@@ -455,22 +373,23 @@ Design and delivery of production web platforms for real clients across industri
 <summary>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/contribution-activity-light.svg">
-  <img src="assets/headings/contribution-activity.svg" alt="🌧️ SIGNAL IN THE RAIN · Contribution Activity" width="760"/>
+  <img src="assets/headings/contribution-activity.svg" alt="Contribution Activity" width="760"/>
 </picture>
 </summary>
 
 <div align="center">
 
-<img alt="GitHub contribution activity over the last 31 days" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-activity-graph.svg" width="760"/>
+<a href="https://github.com/meetkapadia1710-tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-activity-graph-light.svg"><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-activity-graph.svg" alt="GitHub contribution activity over the last 31 days" width="760"/></picture></a>
+
+<a href="https://github.com/meetkapadia1710-tech"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg">
+  <img alt="Animated snake tracing the GitHub contribution calendar" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" width="760"/>
+</picture></a>
 
 </div>
 
 </details>
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
 
 
 <a name="current-focus"></a><a name="-current-mission"></a><a name="-current-campaign--current-focus"></a>
@@ -478,7 +397,7 @@ Design and delivery of production web platforms for real clients across industri
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/current-focus-light.svg">
-  <img src="assets/headings/current-focus.svg" alt="🔥 CURRENT CAMPAIGN · Current Focus" width="760"/>
+  <img src="assets/headings/current-focus.svg" alt="Current Focus" width="760"/>
 </picture>
 </h2>
 
@@ -506,44 +425,37 @@ Current_Status:
     - "Systems & Backend Engineering"
 ```
 
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
-</picture></div>
-
 <a name="connect"></a><a name="-open-channel"></a><a name="-request-an-audience--connect"></a>
 
 <h2 align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/connect-light.svg">
-  <img src="assets/headings/connect.svg" alt="✉️ REQUEST AN AUDIENCE · Connect" width="760"/>
+  <img src="assets/headings/connect.svg" alt="Connect" width="760"/>
 </picture>
 </h2>
 
 <div align="center">
 
-<p>
-<a href="mailto:meetkapadia1710@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-14532D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://linkedin.com/in/meet-kapadia17"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-14532D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://github.com/meetkapadia1710-tech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-2FBF71?style=for-the-badge&logo=github&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://meet-material-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
-<a href="https://meetdevos.vercel.app/"><img alt="MeetOS portfolio" src="https://img.shields.io/badge/MeetOS-2FBF71?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B120E"/></a>
-</p>
+<p><a href="mailto:meetkapadia1710@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email.svg" alt="Email" width="132"/></picture></a> <a href="https://linkedin.com/in/meet-kapadia17"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin.svg" alt="LinkedIn" width="132"/></picture></a> <a href="https://github.com/meetkapadia1710-tech"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/github-light.svg"><img src="assets/buttons/github.svg" alt="GitHub" width="132"/></picture></a> <a href="https://meet-material-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/portfolio-light.svg"><img src="assets/buttons/portfolio.svg" alt="Portfolio" width="132"/></picture></a> <a href="https://meetdevos.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/meetos-light.svg"><img src="assets/buttons/meetos.svg" alt="MeetOS" width="132"/></picture></a></p>
 
 </div>
 
 <div align="center"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider.svg" alt="Bronze and emerald section divider" width="760"/>
+  <img src="assets/divider.svg" alt="" width="760"/>
 </picture></div>
 
 <div align="center">
 
+<p><a href="https://github.com/meetkapadia1710-tech?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/last-signal-light.svg"><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/last-signal.svg" alt="Last Signal: most recently pushed public GitHub repository and push date" width="760"/></picture></a></p>
+
 *"The stack is mine to command. The product still has to ship."*
+
+<a href="https://hits.sh/github.com/meetkapadia1710-tech/"><img alt="Profile view counter" src="https://hits.sh/github.com/meetkapadia1710-tech.svg?style=flat-square&amp;label=Profile%20Views&amp;color=14704A&amp;labelColor=0A2419&amp;extraCount=200"/></a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer.svg" alt="Rain over an emerald wave edged with bronze" width="760"/>
+  <img src="assets/footer.svg" alt="" width="760"/>
 </picture>
 
 </div>

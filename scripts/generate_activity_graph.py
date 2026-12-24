@@ -9,6 +9,8 @@ from pathlib import Path
 import urllib.error
 import urllib.request
 
+from note_art import DARK, rosette, seal
+
 QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
@@ -72,7 +74,7 @@ def fetch_days(username, token, now=None):
 def render_graph(username, days):
     if not days:
         raise ValueError('Cannot render an empty contribution calendar')
-    left, right, top, bottom = 62, 708, 94, 237
+    left, right, top, bottom = 62, 714, 102, 240
     peak = max(count for _, count in days)
     ceiling = max(4, math.ceil(peak / 4) * 4)
     points = [
@@ -84,32 +86,40 @@ def render_graph(username, days):
     total = sum(count for _, count in days)
     title = f'{username} — Contribution Activity'
     description = f'{total} contributions from {days[0][0]} to {days[-1][0]} (UTC)'
+    ink = DARK
+    mark = rosette('seal', seal('activity', 150, (ink.gold, ink.emerald)), .8, .22)
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" '
         'viewBox="0 0 760 300" role="img" aria-labelledby="title description">',
         f'<title id="title">{escape(title)}</title>',
         f'<desc id="description">{escape(description)}</desc>',
-        '<rect width="760" height="300" rx="12" fill="#070B09"/>',
-        '<g font-family="Consolas, Liberation Mono, monospace">',
-        '<text x="24" y="38" fill="#2FBF71" font-size="25" font-weight="600">Contribution Activity</text>',
-        f'<text x="24" y="66" fill="#D7E3DC" font-size="18">{escape(description)}</text>',
+        '<defs><clipPath id="panel"><rect width="760" height="300" rx="8"/></clipPath>'
+        '<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">'
+        f'<path d="M0 1h5" stroke="{ink.emerald}" stroke-width="1.3"/></pattern></defs>',
+        f'<rect width="760" height="300" rx="8" fill="{ink.ground}"/>',
+        f'<g clip-path="url(#panel)"><g transform="translate(690 40)">{mark}</g></g>',
+        f'<g fill="none"><rect x="1" y="1" width="758" height="298" rx="7" stroke="{ink.gold}" stroke-width="1.3"/>'
+        f'<rect x="5.5" y="5.5" width="749" height="289" rx="4" stroke="{ink.line}"/></g>',
+        '<g font-family="Georgia, serif">',
+        f'<text x="26" y="45" fill="{ink.ink}" font-size="34" data-face="serif">Contribution Activity</text>',
+        f'<text x="26" y="72" fill="{ink.soft}" font-size="18">{escape(description)}</text>',
     ]
     for index in range(5):
         value = ceiling * index // 4
         y = bottom - index * (bottom - top) / 4
         parts.extend([
-            f'<path d="M{left},{y:.1f} H{right}" stroke="#4A5A53" fill="none"/>',
-            f'<text x="{left - 12}" y="{y + 5:.1f}" text-anchor="end" fill="#D7E3DC" font-size="17">{value}</text>',
+            f'<path d="M{left},{y:.1f} H{right}" stroke="{ink.line}" fill="none"/>',
+            f'<text x="{left - 12}" y="{y + 5:.1f}" text-anchor="end" fill="{ink.soft}" font-size="17">{value}</text>',
         ])
     parts.extend([
-        f'<polygon points="{left},{bottom} {coordinates} {points[-1][0]:.1f},{bottom}" fill="#14532D" fill-opacity="0.32"/>',
-        f'<polyline points="{coordinates}" fill="none" stroke="#2FBF71" stroke-width="3" stroke-linejoin="round"/>',
+        f'<polygon points="{left},{bottom} {coordinates} {points[-1][0]:.1f},{bottom}" fill="url(#hatch)" fill-opacity="0.75"/>',
+        f'<polyline points="{coordinates}" fill="none" stroke="{ink.emerald}" stroke-width="3" stroke-linejoin="round"/>',
     ])
     for (day, count), (x, y) in zip(days, points):
-        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="#B08D57"><title>{day}: {count} contributions</title></circle>')
+        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{ink.gold}"><title>{day}: {count} contributions</title></circle>')
     for index in sorted(set(range(0, len(days), 5)) | {len(days) - 1}):
         day = days[index][0]
-        parts.append(f'<text x="{points[index][0]:.1f}" y="267" text-anchor="middle" fill="#D7E3DC" font-size="18">{day:%d %b}</text>')
+        parts.append(f'<text x="{points[index][0]:.1f}" y="270" text-anchor="middle" fill="{ink.soft}" font-size="17">{day:%d %b}</text>')
     parts.append('</g></svg>')
     return '\n'.join(parts)
 

@@ -1,8 +1,11 @@
 from datetime import date
+from pathlib import Path
+import sys
 import unittest
 import xml.etree.ElementTree as ET
 
-from scripts.generate_doomsday_countdown import render_countdown
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from generate_doomsday_countdown import render_countdown
 
 
 def card_text(day):

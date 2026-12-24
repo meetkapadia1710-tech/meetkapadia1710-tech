@@ -116,7 +116,9 @@ def validate_assets(directory, filenames=EXPECTED_ASSETS):
             raise ValueError(f'Malformed SVG: {path}') from error
         if root.tag != SVG + 'svg':
             raise ValueError(f'Expected an SVG document: {path}')
-        text = ' '.join(' '.join(root.itertext()).split())
+        # Outlined labels are paths, so their wording survives only in aria-label.
+        labels = (element.get('aria-label', '') for element in root.iter())
+        text = ' '.join(' '.join([*root.itertext(), *labels]).split())
         if ERROR_MESSAGE.search(text):
             raise ValueError(f'Generated an error card instead of profile data: {path}')
         if not has_visible_content(root):
@@ -128,7 +130,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', nargs='?', type=Path, default=Path('dist'))
     parser.add_argument('--asset', action='append',
-                        choices=(*EXPECTED_ASSETS, 'doomsday-countdown.svg', 'last-signal.svg'),
+                        choices=(*EXPECTED_ASSETS, 'github-stats-light.svg', 'github-top-langs-light.svg',
+                                 'github-activity-graph-light.svg', 'doomsday-countdown.svg',
+                                 'last-signal.svg', 'last-signal-light.svg', 'proof.svg', 'proof-light.svg',
+                                 'proof-mobile.svg', 'proof-mobile-light.svg'),
                         help='Validate only this asset; repeat for multiple assets')
     args = parser.parse_args()
     try:

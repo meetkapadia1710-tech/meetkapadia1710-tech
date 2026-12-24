@@ -29,6 +29,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Install the artwork dependencies
+        run: python3 -m pip install --disable-pip-version-check -r scripts/requirements-art.txt
+
       - name: Test asset validation
         run: python3 -m unittest discover -s tests -v
 
@@ -37,8 +40,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%235CFFA0&color_dots=%230F1A14,%230E3B20,%2314532D,%232FBF71,%235CFFA0
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%235CFFA0&color_dots=%230F1A14,%230E3B20,%2314532D,%232FBF71,%235CFFA0
+            dist/github-contribution-grid-snake.svg?color_snake=%237C5310&color_dots=%23CFDFCB,%239CCBA6,%235BA478,%2314704A,%230A3622
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E2B85F&color_dots=%23123626,%231F5E41,%232F8F60,%234CCB87,%23A6F0C6
 
       - name: Style the snake SVGs and support reduced motion
         run: python3 scripts/set_snake_background.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
@@ -47,7 +50,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=stars&card_width=460&bg_color=070B09&title_color=2FBF71&text_color=D7E3DC&icon_color=B08D57&hide_border=true&disable_animations=true
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=stars&card_width=460&bg_color=0A2419&title_color=E3F1E2&text_color=E3F1E2&icon_color=E2B85F&border_color=E2B85F&border_radius=8&disable_animations=true
           path: dist/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           # Use the core bundled in the action's frozen lockfile (currently 2.2.0).
@@ -71,7 +74,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&card_width=460&bg_color=070B09&title_color=2FBF71&text_color=D7E3DC&icon_color=B08D57&hide_border=true&langs_count=8&disable_animations=true
+          options: username=${{ github.repository_owner }}&layout=compact&card_width=460&bg_color=0A2419&title_color=E3F1E2&text_color=E3F1E2&icon_color=E2B85F&border_color=E2B85F&border_radius=8&langs_count=8&disable_animations=true
           path: dist/github-top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           core_version: ""
@@ -86,10 +89,19 @@ jobs:
       - name: Generate Doomsday countdown
         run: python3 scripts/generate_doomsday_countdown.py
 
+      - name: Generate profile proof
+        run: python3 scripts/generate_proof.py --live
+
       - name: Validate generated SVGs before publishing
         run: |
           python3 scripts/validate_profile_assets.py dist
-          python3 scripts/validate_profile_assets.py dist --asset doomsday-countdown.svg
+          python3 scripts/outline_cards.py --light dist/github-stats.svg dist/github-top-langs.svg dist/github-activity-graph.svg
+          python3 scripts/outline_cards.py dist/doomsday-countdown.svg
+          python3 scripts/validate_profile_assets.py dist
+          python3 scripts/validate_profile_assets.py dist \
+            --asset github-stats-light.svg --asset github-top-langs-light.svg --asset github-activity-graph-light.svg \
+            --asset doomsday-countdown.svg --asset proof.svg --asset proof-light.svg \
+            --asset proof-mobile.svg --asset proof-mobile-light.svg
 
       - name: Upload validated profile cards
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2

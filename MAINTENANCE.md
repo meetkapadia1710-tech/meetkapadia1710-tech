@@ -2,38 +2,44 @@
 
 The README is the public profile. The Python validator and GitHub Actions workflows
 maintain the SVGs served from the `output` branch. Python 3.9 or newer is
-required; the validator and tests use only the standard library.
+required, plus the packages in `scripts/requirements-art.txt`.
 
 ## Theme
 
-The Doctor Doom palette uses near-black backgrounds (`#070B09`, `#0B120E`), hood green
-(`#14532D`, `#0E3B20`), emerald glow (`#2FBF71`, `#5CFFA0`), steel (`#8FA39A`, `#C5D1CB`,
-`#4A5A53`), bronze trim (`#B08D57`), and pale text (`#D7E3DC`). Light variants use
-parchment (`#EEF2EE`), hood-green text, and bronze accents (`#8A6A35`).
+The profile is a Latverian banknote: Doom rules a country, so his face is on the money.
+Dark mode prints it on deep green stock and light mode on banknote paper. Every color
+lives in `DARK` and `LIGHT` in `scripts/note_art.py`. The tech rows, `snake.yml`, and the
+LeetCode card in `README.md` repeat those values, so change them together.
 
-- `assets/header.svg`, `assets/footer.svg`, and `assets/divider.svg` contain the original
-  vector artwork. Their light variants and the section headers use picture
-  sources selected by color scheme. Rain, the brief header flash, the typing
-  lines, and the About boot sequence respect reduced-motion preferences.
-- `README.md` centers the artwork and cards with a 760 px cap, stacks the telemetry
-  cards at equal width, and links the quick navigation to named section anchors.
-  Featured Projects and More Builds use two-column dossier grids. Full details
-  preserve each project's fields and links below its grid.
-- `data/projects.json` stores the dossier copy and links. `scripts/generate_profile_art.py`
-  regenerates dossiers, section headers, light variants, and the boot sequence.
-  `scripts/generate_tech_icons.mjs` builds local technology rows from the pinned
-  CC0 Simple Icons package. Java and VS Code use monograms.
-- `assets/social-preview.png` is the static 1280×640 export of the dark header,
-  framed on the theme background and ready for GitHub social preview settings.
-- Last Signal reports the latest public push for the profile owner, including
-  the profile repository itself. `scripts/generate_last_signal.py` runs in the
-  existing daily countdown workflow using its built-in token. A failed request
-  leaves the previous SVG on `output`. The committed copy is a local snapshot.
+- `scripts/note_art.py` draws the shared line work: lathe rosettes, braids, and waves.
+  Each project's seal is generated from its slug, so no two match.
+- `scripts/mask_portrait.py` engraves the mask. Parallel lines cross a height field, which
+  bends them and sets their thickness.
+- `scripts/generate_hero.py` prints the desktop and mobile headers, the tagline, link
+  buttons, and navigation. Brand icons come from `data/brand_icons.json` (Simple Icons, CC0).
+- `scripts/generate_profile_art.py` prints the headings, project cards, ledgers, divider,
+  and footer. Project copy lives in `data/projects.json`. The AI/ML and Achievements
+  ledgers read their text tables in `README.md`.
+- `scripts/generate_tech_icons.mjs` prints the technology stamps from the pinned CC0
+  Simple Icons package. Java and VS Code use monograms.
+- `scripts/generate_proof.py` prints the stats strip. `data/proof.json` holds fallback
+  values for when LeetCode or CodeChef cannot be read. The strip is published to `output`,
+  not committed.
+- `scripts/outlined_type.py` turns text into shapes using the OFL fonts in `assets/fonts`,
+  because GitHub does not load web fonts inside SVGs. `scripts/outline_cards.py` does the
+  same for the live cards, and `--light` also writes their light versions.
+- Headers, ledgers, technology stamps, and the stats strip have `-mobile` versions, which
+  `README.md` selects below 600 px so their text stays readable on phones.
+- The rosettes, eyes, and taglines are the only animated parts, and they respect
+  reduced-motion preferences.
+- `assets/social-preview.png` is a static 1280×640 export of the dark header for GitHub's
+  social preview setting. Export it again after changing the header.
+- Last Signal reports the latest public push for the profile owner, excluding the profile
+  repository. `scripts/generate_last_signal.py` runs in the daily countdown workflow using
+  its built-in token. A failed request leaves the previous SVG on `output`.
 - `.github/workflows/snake.yml` sets the stats, languages, and snake colors. The
-  stats card hides rank and stars. Both snakes use `#0F1A14` for empty cells.
-  `scripts/set_snake_background.py` adds a dark panel and reduced-motion support
-  to both snake SVGs.
-- `scripts/generate_activity_graph.py` sets the activity graph palette.
+  stats card hides rank and stars. `scripts/set_snake_background.py` adds a panel in
+  each theme's color and reduced-motion support to both snake SVGs.
 - The `CARD_DATES` constant in `scripts/generate_doomsday_countdown.py` holds the
   [U.S. theatrical release](https://movies.disney.com/avengers-doomsday) and
   internship switch dates. The card counts down by UTC calendar day, shows
@@ -65,8 +71,11 @@ From the repository root, run:
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
+python -m pip install -r scripts/requirements-art.txt
+python scripts/generate_hero.py
 python scripts/generate_profile_art.py
 node scripts/generate_tech_icons.mjs
+git add --intent-to-add -- assets
 git diff --exit-code -- assets
 python -m unittest discover -s tests -v
 python scripts/validate_profile_assets.py dist
@@ -88,8 +97,8 @@ version, update its checksum in `.github/workflows/ci.yml` as well.
 selected pushes to `main`, or manually from the repository's Actions tab.
 Scheduled execution times may be delayed by GitHub.
 
-The generation job has read-only repository access. It runs tests, generates all
-six cards, validates them, and uploads a short-lived artifact. A separate job
+The generation job has read-only repository access. It runs tests, generates every
+card, validates them, and uploads a short-lived artifact. A separate job
 downloads that artifact and publishes it to `output` with write permission.
 Only runs from `main` can publish; manual runs from other branches generate an
 artifact for inspection. A failure before publication leaves existing cards intact.
@@ -120,7 +129,7 @@ GitHub can delay scheduled runs, contribution processing, and image-cache refres
 so a commit may take longer than 15 minutes to appear. Local commits must be pushed
 to GitHub and qualify for the contribution calendar before they can appear.
 
-This lightweight workflow generates and validates only `github-activity-graph.svg`.
+This lightweight workflow generates and validates only the dark and light activity graphs.
 Publication preserves the other files in `output`, and the publishing workflows
 share a concurrency group to prevent concurrent writes. Read-only generation and
 write access restricted to publication also apply to these refreshes. API failures

@@ -25,16 +25,24 @@ jobs:
 
       - name: Generate and validate countdown
         run: |
+          python3 -m pip install --disable-pip-version-check -r scripts/requirements-art.txt
           python3 scripts/generate_doomsday_countdown.py
+          python3 scripts/outline_cards.py dist/doomsday-countdown.svg
           python3 scripts/validate_profile_assets.py dist --asset doomsday-countdown.svg
+
+      - name: Refresh profile proof
+        run: |
+          python3 scripts/generate_proof.py --live
+          python3 scripts/validate_profile_assets.py dist --asset proof.svg --asset proof-light.svg --asset proof-mobile.svg --asset proof-mobile-light.svg
 
       - name: Refresh Last Signal
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_OWNER: ${{ github.repository_owner }}
         run: |
-          if python3 scripts/generate_last_signal.py "$PROFILE_OWNER"; then
-            python3 scripts/validate_profile_assets.py dist --asset last-signal.svg
+          if python3 scripts/generate_last_signal.py "$PROFILE_OWNER" --light-output dist/last-signal-light.svg; then
+            python3 scripts/outline_cards.py dist/last-signal.svg dist/last-signal-light.svg
+            python3 scripts/validate_profile_assets.py dist --asset last-signal.svg --asset last-signal-light.svg
           else
             echo "::warning::Last Signal refresh failed. Keeping the previous published card."
           fi

@@ -34,14 +34,17 @@ jobs:
           PROFILE_USERNAME: ${{ github.repository_owner }}
         run: python3 scripts/generate_activity_graph.py "$PROFILE_USERNAME"
 
-      - name: Validate activity graph
-        run: python3 scripts/validate_profile_assets.py dist --asset github-activity-graph.svg
+      - name: Outline and validate activity graph
+        run: |
+          python3 -m pip install --disable-pip-version-check -r scripts/requirements-art.txt
+          python3 scripts/outline_cards.py --light dist/github-activity-graph.svg
+          python3 scripts/validate_profile_assets.py dist --asset github-activity-graph.svg --asset github-activity-graph-light.svg
 
       - name: Upload validated activity graph
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: activity-graph
-          path: dist/github-activity-graph.svg
+          path: dist/github-activity-graph*.svg
           if-no-files-found: error
           retention-days: 1
 
