@@ -1,11 +1,6 @@
 <div align="center">
 
-<a href="#about-me"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg">
-<source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-<source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-<img src="assets/header.svg" width="760" alt="Meet Kapadia. The Last Engineer Standing. Software Engineer, AI Systems, and Full-Stack. IIIT Vadodara, B.Tech CSE 2024–2028, Gujarat, India."/>
-</picture></a>
+<a href="#about-me"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/header-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header.svg" width="760" alt="Meet Kapadia. The Last Engineer Standing. Software Engineer, AI Systems, and Full-Stack. IIIT Vadodara, B.Tech CSE 2024–2028, Gujarat, India."/></picture></a>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg"><img src="assets/typing.svg" alt="Production-grade AI + full-stack systems. Distributed systems · concurrency · performance. Rule the stack. Ship the product." width="760"/></picture>
 
@@ -381,11 +376,7 @@ Design and delivery of production web platforms for real clients across industri
 
 <a href="https://github.com/meetkapadia1710-tech"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-activity-graph-light.svg"><img src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/refs/heads/output/github-activity-graph.svg" alt="GitHub contribution activity over the last 31 days" width="760"/></picture></a>
 
-<a href="https://github.com/meetkapadia1710-tech"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg">
-  <img alt="Animated snake tracing the GitHub contribution calendar" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" width="760"/>
-</picture></a>
+<a href="https://github.com/meetkapadia1710-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg"><img alt="Animated snake tracing the GitHub contribution calendar" src="https://raw.githubusercontent.com/meetkapadia1710-tech/meetkapadia1710-tech/output/github-contribution-grid-snake.svg" width="760"/></picture></a>
 
 </div>
 

@@ -21,6 +21,11 @@ SVG = '{http://www.w3.org/2000/svg}'
 
 
 class ThemeArtTests(unittest.TestCase):
+    def test_linked_pictures_stay_on_one_line(self):
+        """GitHub ends the paragraph at a line-leading <source>, which empties the <picture>."""
+        readme = (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf-8')
+        self.assertNotRegex(readme, r'<a [^>]*><picture>[ \t]*\n')
+
     def test_readme_images_exist_and_each_theme_fits_budget(self):
         readme = (ROOT / 'README.md').read_text(encoding='utf-8')
         images = set(re.findall(r'(?:src|srcset)="(assets/[^"]+)"', readme))
